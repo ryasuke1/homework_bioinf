@@ -1,0 +1,106 @@
+CLUSTAL format alignment by MAFFT L-INS-i (v7.526)
+
+
+Homo_sapiens    ---atggcgacgaaggccgtgtgcgtgctgaagggcgacggcccagtgcagggcatcatc
+Gallus_gallus   atggcgacgctgaaggccgtgtgcgtgatgaagggggacggccccgtggagggggtcatc
+Taeniopygia_gut atggcggcgatgcgggccgtgtgcgtgatgcagggcgagggggctgtgaagggtgtcatc
+Pelodiscus_sine atggcggcggtgaaggccgtgtgcgtgctgcagggggagggcgcggtgaagggcgtcatc
+Alligator_sinen atggcggcgttgaaggctgtgtgcgtgctgcgcggggacgggcccgtgtccggcgtcgtc
+Crocodylus_poro atggtagggctgaaggccgtgtgcgtgctgcgcggggacgggcccgtgcacggcgtcgtc
+Podarcis_murali atggcggtgcagaaggctgtttgcgtcatggccggcgactcccccgtcaaaggcgtcatt
+Bombina_bombina ------atggtgaaggcgatctgtgtgctcaagggaacaagtgatgtcaccggcgttgtc
+Gasterosteus_ac ---atggttgtgaaagctgtgtgtgtgctgaaaggagcaggcgagaccactgggaccatt
+Carassius_aurat ---atggcgaagaaggccgtttgtgttcttaaaggcactggagaagtgaacggcactgtt
+Scyliorhinus_ca ---------atgaaggcgatctgcgtgttgaagggaaccggggaagtgacaggcaccatc
+                           * ..** .* **.**  *    ** .        ..    ** ....*.
+
+Homo_sapiens    aatttcgagcagaaggaaagtaatgga---ccagtgaaggtgtggggaagcattaaagga
+Gallus_gallus   cacttccagcagcagg---ggagcggg---ccagtaaaggttactggaaaaattactggc
+Taeniopygia_gut cacttcgagcagcagg---gtaccggg---ccggtgaaagtcactggggaaatcactgga
+Pelodiscus_sine aacttcgagcagcagg---gtactgga---ccggtatcactctcgggaactattgaaggt
+Alligator_sinen aatttcgagcagaagg---atagtgga---ccagtaaagctgtcaggaagcattcaaggt
+Crocodylus_poro accttcgagcaaaagg---atagtgga---ccagtaaaggtgtcaggaagcattgaaggt
+Podarcis_murali ttcttcgagcagaagg---gtaacgga---cctgtaactgtttcaggaagtattagtggg
+Bombina_bombina cgattcgagcaagagg---gtaacgga---ccagtaacagttgatggcagcatcgagggg
+Gasterosteus_ac tattttgagcaggaaa---gcgataaagcggctgtgaagctgactggtgaaatcaaaggc
+Carassius_aurat aatttcgagcaagagg---atgacaagtcttcagtgaagctctcgggtaaaatcactggc
+Scyliorhinus_ca gaatttgaccaatctg---gagatgga---cctgtaactgtaaaaggaagcatcactgga
+                   **. * **.   .   . . ....    * **.    *    ** .  **.   ** 
+
+Homo_sapiens    ctgactgaaggcctgcatggattccatgttcatgagtttggagataatacagcaggctgt
+Gallus_gallus   ttgtctgatggagatcatggcttccatgtgcatgaatttggagacaacacaaatgggtgt
+Taeniopygia_gut ttggccgatggggagcatggcttccacgtccatgagttcggggacaacaccaatgggtgc
+Pelodiscus_sine ttgactgaaggaaaacatggtttccatgtccatgaatttggagacaacacaaatggatgt
+Alligator_sinen ttgagtgatggaaaacatggcttccatgttcatgaatttggagacaacactaatggatgc
+Crocodylus_poro ttgaatgatggaaaacatggcttccatgttcatgaatttggagacaacactaatggatgc
+Podarcis_murali ctaactccaggaaaacatgggttccacgtccatgaatttggagacaacacaaacggatgt
+Bombina_bombina ctcgctgatggcaatcatggcttccatatccatgcttttggcgataataccaatggttgt
+Gasterosteus_ac ctcactcctggagagcatggcttccatgtccatgcttttggagacaatacaaacgggtgc
+Carassius_aurat cttactcctggaaagcatggtttccatgtccatgcttttggagacaacacaaacggctgc
+Scyliorhinus_ca ttgactcctggaaagcatgggttccatgttcatgcgtttggagataatacaaatggctgc
+                .*   .   **    ***** *****..* ****  **.** **.**.** .  ** **.
+
+Homo_sapiens    accagtgcaggtcctcactttaatcctctatccagaaaacacggtgggccaaaggatgaa
+Gallus_gallus   accagcgcaggtgctcacttcaatcctgaaggcaagcagcatggtggaccaaaagatgca
+Taeniopygia_gut accagtgcaggccctcacttcaacccggagcagaagaagcacgggggtcccagcgatgcc
+Pelodiscus_sine accagtgcaggtgctcacttcaatcctcatggcaaaaaacatggtggaccacaagatcaa
+Alligator_sinen atcagtgcaggtgctcacttcaatccttatggcaaaaaacatggtggaccagatgatgaa
+Crocodylus_poro atcagtgcaggtgctcacttcaatccttatggcaaaaaacatggtggaccagatgatgat
+Podarcis_murali accagtgcaggccctcacttcaatcctgaggggaaaactcatggtggaccagaagatgaa
+Bombina_bombina ataagcgcaggtcctcatttcaatccagaaggcaaaaaacatggtggcccaactgatgaa
+Gasterosteus_ac attagtgcgggccctcacttcaatccccatagcaagactcacgcaggccctaatgatgaa
+Carassius_aurat accagtgcaggtccgcactacaaccctcataatcaaactcacggtggaccaactgatagt
+Scyliorhinus_ca atcagtgcaggacctcactacaacccgttttcgaaaactcatggtggaccaggtgctgaa
+                *. **.**.**  * **.* .**.**        ..   **.*  ** **    * *   
+
+Homo_sapiens    gagaggcatgttggagacttgggcaatgtgactgctgacaaagatggtgtggccgatgtg
+Gallus_gallus   gataggcacgtgggtgacctcggcaatgtgactgc---aaagggaggagtggcagaagta
+Taeniopygia_gut gagaggcatgtgggagacctgggcaatgtgactgc---caaaggaggcgtggcccaggtg
+Pelodiscus_sine gagaggcatgttggagatcttggcaatgtgactgctaataaagatggtgttgcaaaagtg
+Alligator_sinen gagaggcatgttggagacctcggcaatgtgactgc---taagggtggagtggcagagata
+Crocodylus_poro gagaggcatgttggagacctcggcaatgtgactgc---taagggtggagtggcggagata
+Podarcis_murali gaaaggcatgttggtgatcttggaaatgtgactgcagatggttcaggtgtagcaacagta
+Bombina_bombina gagaggcatgttggggatcttggaaatgtaacttc---tgcagatggagtggctaagttc
+Gasterosteus_ac atcaggcatgttggcgacttgggaaatgtgactgctggaggagataatattgccaagata
+Carassius_aurat gtcagacacgtcggagaccttggtaatgtgatagctgataaagatggtgttgcagatatt
+Scyliorhinus_ca gaaagacatgttggtgatctaggcaatgtggaggctaatggagatggtgtggctaccatt
+                .  **.**.** ** **..* ** *****..   *    .     .. .* **     * 
+
+Homo_sapiens    tctattgaagattctgtgatctcactctcaggagaccattgcatcattggccgcacactg
+Gallus_gallus   gaaatagaagattctgtcatttctcttaccggaccacactgcatcattggccgtaccatg
+Taeniopygia_gut tccatccaggattccgtcatttccctctctggaccacactgcatcatcggccgcaccatg
+Pelodiscus_sine tctattacggattctttaatttctcttaatggaccacagtctattattggacgcactatg
+Alligator_sinen tccattgtagattcccacatttcacttactggacccaattgcattattggacgtactgtg
+Crocodylus_poro tccattatagattcccagatttcacttactggaccccagtgcattattggacgtaccatg
+Podarcis_murali tcaatacaggaccatattatttctctctcggggccacattgcattatcgggcgtactatg
+Bombina_bombina aaatttgaagactctgttatttctttgactggtcctcattccataattggtcgcactgca
+Gasterosteus_ac gacatcacagacaaggtgatcaccctcactggccagcattccatcattggcagaaccatg
+Carassius_aurat gacattgtggataaaatggtgaccctgtttggggaatactccgtcattgggaggaccatg
+Scyliorhinus_ca gaaatccaggataatcaactccatctttctggggaaaggtccattattggacgtacactt
+                    *   .**.       *    .*    **     . * ..* **.**  * **  . 
+
+Homo_sapiens    gtggtccatgaaaaagcagatgacttgggcaaaggtggaaatgaagaaagtacaaagaca
+Gallus_gallus   gtggtccatgcaaaaagtgatgacctgggtagagggggagataatgagagcaaactaact
+Taeniopygia_gut gtggtgcacgagaggcgggacgacctgggcagagggggcaatgacgagagcctgctcact
+Pelodiscus_sine gtggtccatgagaaagatgacgacttgggtaaagggggaaatgaggagagctcaaaaact
+Alligator_sinen gtggttcatgataaggaagatgacttgggtaaaggagaaaatgaagagagcacaaaaact
+Crocodylus_poro gtggtccatgagaaagaggatgacttgggtaaaggagaaaatgaggagagcacaaaaact
+Podarcis_murali gtggttcatgaaaaagttgatgatctgggtagaggaggaaatgaagagagcaagaaaact
+Bombina_bombina gtggttcatgagaagactgacgacttgggcaaaggtggcaatgatgagagttttatcaca
+Gasterosteus_ac gtgatccacgagaaagcagacgacctgggaaaaggtggcaacgaagagagtctaaagaca
+Carassius_aurat gtgatccacgagaaagaggatgacttgggtaaaggaggcaatgaagaaagtcttaaaacc
+Scyliorhinus_ca gtggttcatgagaaggaagatgacttgggaaaaggtggagatgaggagagcactcgaaca
+                ***.* **.*  *..   **.**..**** *.*** *. .*..* **.**.      ** 
+
+Homo_sapiens    ggaaacgctggaagtcgtttggcttgtggtgtaattgggatcgcccaataa---
+Gallus_gallus   ggaaatgctggacctcgtttagcttgtggtgtaattggaatagccaagtgctaa
+Taeniopygia_gut ggaaatgcagggccccgcctggcctgtggagtgattgggattgccaagagctag
+Pelodiscus_sine ggcaatgctggtgctcgtctggcttgtggtgttattggaatagctaagatctaa
+Alligator_sinen ggcaatgctggtggtcgcttggcttgtggtgtaattggaatagccaagatgtaa
+Crocodylus_poro ggcaatgctggtggtcgcttggcttgtggcgtaattggaatagccaagatgtaa
+Podarcis_murali ggaaatgctggtgctcgtctagcttgtggtgtgattggactggccaaggcttaa
+Bombina_bombina ggcaatgctggtggtcgcttggcatgtggagtaattggcattgctcagtga---
+Gasterosteus_ac ggcaacgctggtagtcgtctggcgtgtggagtcattggcatcgcccagtaa---
+Carassius_aurat ggcaacgctggaggtcgtctggcctgtggtgttataggcatcactcagtga---
+Scyliorhinus_ca ggaaatgctggaagtcgtttagcctgtggtgtaattggaattgctaaagattga
+                ** **.** **   .**..*.** ***** ** ** **  * .*. *.      

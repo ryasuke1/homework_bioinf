@@ -1,0 +1,11 @@
+gene_symbol	species_scientific	species_russian	accession	cds_length
+SOD1	Gallus gallus	домашняя курица	NM_205064.2	465
+SOD1	Taeniopygia guttata	зебровая амадина	NM_001245154.2	465
+SOD1	Pelodiscus sinensis	китайский трионикс	XM_006126060.4	468
+SOD1	Alligator sinensis	китайский аллигатор	XM_006035690.2	465
+SOD1	Crocodylus porosus	гребнистый крокодил	XM_019528820.1	465
+SOD1	Podarcis muralis	стенная ящерица	XM_028727017.2	468
+SOD1	Bombina bombina	краснобрюхая жерлянка	XM_053705975.1	456
+sod1	Gasterosteus aculeatus	трехиглая колюшка	XM_040182503.2	465
+sod1	Carassius auratus	золотая рыбка	XM_026273656.1	465
+sod1	Scyliorhinus canicula	малая пятнистая кошачья акула	XM_038802308.1	459

@@ -1,0 +1,5 @@
+pair_id	tool	human_gene	mouse_gene	human_accession_version	mouse_accession_version	human_cds_length	mouse_cds_length	alignment_length	coverage_pct_longer_seq	identity_n	identity_denom	identity_pct	similarity_n	similarity_denom	similarity_pct	gaps_n	gaps_denom	gaps_pct	score	job_id
+TYR_Tyr	needle	TYR	Tyr	NM_000372.5	NM_011661.6	1590	1602	1613	100.69	1350	1613	83.7	1350	1613	83.7	34	1613	2.1	5712.5	emboss_needle-R20260406-173902-0156-93355718-p1m
+TYR_Tyr	water	TYR	Tyr	NM_000372.5	NM_011661.6	1590	1602	1613	100.69	1350	1613	83.7	1350	1613	83.7	34	1613	2.1	5712.5	emboss_water-R20260406-174116-0923-37270856-p2m
+OCA2_Oca2	needle	OCA2	Oca2	NM_000275.3	NM_021879.3	2517	2502	2576	102.34	2023	2576	78.5	2023	2576	78.5	133	2576	5.2	8083.5	emboss_needle-R20260406-174542-0453-33791130-p2m
+OCA2_Oca2	water	OCA2	Oca2	NM_000275.3	NM_021879.3	2517	2502	2576	102.34	2023	2576	78.5	2023	2576	78.5	133	2576	5.2	8083.5	emboss_water-R20260406-174555-0108-4957359-p1m
