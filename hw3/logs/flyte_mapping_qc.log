@@ -1,0 +1,6 @@
+Running Execution on local.
+application/gzip
+application/gzip
+Analysis complete for SRR826450_1.fastq.gz
+Analysis complete for SRR826450_2.fastq.gz
+QCSummary(flagstat_path='results/SRR826450.flyte.flagstat.txt', summary_path='results/SRR826450.flyte.mapping_qc.tsv', mapped_percent=97.19, status='OK')

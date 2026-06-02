@@ -1,0 +1,31 @@
+[input] sample=SRR826450
+[input] read1=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_1.fastq.gz
+[input] read2=https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_2.fastq.gz
+[input] reference=https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz
+[download] https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_1.fastq.gz -> ./data/raw/SRR826450_1.fastq.gz
+[download] https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_2.fastq.gz -> ./data/raw/SRR826450_2.fastq.gz
+[download] https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz -> ./data/reference/GCF_000005845.2_ASM584v2_genomic.fna.gz
+[reference] decompress ./data/reference/GCF_000005845.2_ASM584v2_genomic.fna.gz
+[fastqc] ./data/raw/SRR826450_1.fastq.gz ./data/raw/SRR826450_2.fastq.gz
+application/gzip
+application/gzip
+Analysis complete for SRR826450_1.fastq.gz
+Analysis complete for SRR826450_2.fastq.gz
+[bwa index] ./data/reference/GCF_000005845.2_ASM584v2_genomic.fna
+[bwa mem] create ./data/alignment/SRR826450.sam
+[samtools view] SAM -> BAM
+[samtools sort] ./data/alignment/SRR826450.bam -> ./data/alignment/SRR826450.sorted.bam
+[samtools index] ./data/alignment/SRR826450.sorted.bam
+[samtools flagstat] ./data/alignment/SRR826450.sorted.bam -> ./results/SRR826450.flagstat.txt
+[parse flagstat] threshold=90%
+flagstat_file	total_reads	mapped_reads	mapped_percent	threshold_percent	status
+results/SRR826450.flagstat.txt	301632	293154	97.19	90.0	OK
+Mapped reads: 293154 / 301632
+Mapped percent: 97.19%
+Threshold: 90.00%
+Status: OK
+[result]
+Mapped reads: 293154 / 301632
+Mapped percent: 97.19%
+Threshold: 90.00%
+Status: OK

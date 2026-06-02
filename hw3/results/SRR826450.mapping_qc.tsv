@@ -1,0 +1,2 @@
+flagstat_file	total_reads	mapped_reads	mapped_percent	threshold_percent	status
+results/SRR826450.flagstat.txt	301632	293154	97.19	90.0	OK

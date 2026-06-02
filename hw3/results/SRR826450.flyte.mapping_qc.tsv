@@ -1,0 +1,2 @@
+sample	total_reads	mapped_reads	mapped_percent	threshold_percent	status
+SRR826450	301632	293154	97.19	90.00	OK

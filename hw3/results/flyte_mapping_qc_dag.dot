@@ -1,0 +1,26 @@
+digraph flyte_mapping_qc {
+  graph [rankdir=LR, bgcolor=white, pad=0.25, nodesep=0.45, ranksep=0.6];
+  node [shape=box, style="rounded,filled", fillcolor="#F7F9FC", color="#506078", fontname="Helvetica", fontsize=11];
+  edge [color="#506078", arrowsize=0.7];
+  start [shape=circle, label="start", fillcolor="#E8F5E9", width=0.55];
+  end [shape=doublecircle, label="end", fillcolor="#E3F2FD", width=0.55];
+  "n0" [label="download_reference"];
+  "n1" [label="download_fastq_pair"];
+  "n2" [label="index_reference"];
+  "n3" [label="run_fastqc"];
+  "n4" [label="align_reads"];
+  "n5" [label="sam_to_sorted_bam"];
+  "n6" [label="run_flagstat"];
+  "n7" [label="parse_mapping_qc"];
+  start -> "n0";
+  start -> "n1";
+  "n0" -> "n2";
+  "n1" -> "n3";
+  "n2" -> "n4";
+  "n1" -> "n4";
+  "n3" -> "n4";
+  "n4" -> "n5";
+  "n5" -> "n6";
+  "n6" -> "n7";
+  "n7" -> end;
+}

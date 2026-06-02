@@ -1,0 +1,2 @@
+run_accession	fastq_ftp	fastq_md5	fastq_bytes	library_layout	instrument_platform	instrument_model	scientific_name
+SRR826450	ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR826/SRR826450/SRR826450_2.fastq.gz	1e48bd887483683866c00a59440370d4;eb6bf2e4a1b8dedb35e364b88da406f5	12590527;14456745	PAIRED	ILLUMINA	Illumina MiSeq	Escherichia coli str. K-12 substr. MG1655

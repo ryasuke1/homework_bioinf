@@ -1,0 +1,4 @@
+Mapped reads: 293154 / 301632
+Mapped percent: 97.19%
+Threshold: 90.00%
+Status: OK
