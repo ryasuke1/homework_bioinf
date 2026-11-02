@@ -1,0 +1,3216 @@
+{
+  "query": "rs10576[All Fields] OR rs1057885[All Fields] OR rs7278168[All Fields] OR rs3989369[All Fields] OR rs61735760[All Fields] OR rs114942253[All Fields] OR rs4986958[All Fields] OR rs73901831[All Fields] OR rs113417859[All Fields] OR rs461155[All Fields] OR rs116476013[All Fields] OR rs7289170[All Fields] OR rs34000365[All Fields] OR rs115877869[All Fields] OR rs61735928[All Fields] OR rs115157927[All Fields] OR rs9618556[All Fields] OR rs114971216[All Fields] OR rs115736959[All Fields] OR rs116398106[All Fields] OR rs61739341[All Fields] OR rs115446312[All Fields] OR rs116048331[All Fields] OR rs115006916[All Fields] OR rs115131208[All Fields] OR rs17885497[All Fields] OR rs17884212[All Fields] OR rs5753130[All Fields] OR rs5749104[All Fields] OR rs115812777[All Fields] OR rs116155456[All Fields] OR rs112070427[All Fields] OR rs2267161[All Fields] OR rs113930388[All Fields] OR rs11913728[All Fields] OR rs116641021[All Fields] OR rs2228619[All Fields] OR rs79923828[All Fields] OR rs114246562[All Fields] OR rs59349720[All Fields] OR rs115801300[All Fields] OR rs114289284[All Fields] OR rs5750728[All Fields] OR rs17565[All Fields] OR rs114948690[All Fields] OR rs115302874[All Fields] OR rs115365592[All Fields] OR rs5995793[All Fields] OR rs5995794[All Fields] OR rs114043304[All Fields]",
+  "accession_date": "2026-11-02",
+  "esearch": {
+    "header": {
+      "type": "esearch",
+      "version": "0.3"
+    },
+    "esearchresult": {
+      "count": "17",
+      "retmax": "17",
+      "retstart": "0",
+      "idlist": [
+        "3043387",
+        "1430579",
+        "1230435",
+        "789863",
+        "786695",
+        "783879",
+        "725856",
+        "714835",
+        "712286",
+        "710905",
+        "709520",
+        "709199",
+        "703381",
+        "478324",
+        "402527",
+        "95174",
+        "36376"
+      ],
+      "translationset": [],
+      "translationstack": [
+        {
+          "term": "rs114942253[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        {
+          "term": "rs4986958[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs73901831[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs116476013[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs7289170[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs34000365[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs9618556[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs114971216[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs115736959[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs115446312[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs116048331[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs2267161[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs113930388[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs114246562[All Fields]",
+          "field": "All Fields",
+          "count": "2",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs59349720[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR",
+        {
+          "term": "rs17565[All Fields]",
+          "field": "All Fields",
+          "count": "1",
+          "explode": "N"
+        },
+        "OR"
+      ],
+      "querytranslation": "rs114942253[All Fields] OR rs4986958[All Fields] OR rs73901831[All Fields] OR rs116476013[All Fields] OR rs7289170[All Fields] OR rs34000365[All Fields] OR rs9618556[All Fields] OR rs114971216[All Fields] OR rs115736959[All Fields] OR rs115446312[All Fields] OR rs116048331[All Fields] OR rs2267161[All Fields] OR rs113930388[All Fields] OR rs114246562[All Fields] OR rs59349720[All Fields] OR rs17565[All Fields]",
+      "errorlist": {
+        "phrasesnotfound": [
+          "rs10576[All Fields]",
+          "rs1057885[All Fields]",
+          "rs7278168[All Fields]",
+          "rs3989369[All Fields]",
+          "rs61735760[All Fields]",
+          "rs113417859[All Fields]",
+          "rs461155[All Fields]",
+          "rs115877869[All Fields]",
+          "rs61735928[All Fields]",
+          "rs115157927[All Fields]",
+          "rs116398106[All Fields]",
+          "rs61739341[All Fields]",
+          "rs115006916[All Fields]",
+          "rs115131208[All Fields]",
+          "rs17885497[All Fields]",
+          "rs17884212[All Fields]",
+          "rs5753130[All Fields]",
+          "rs5749104[All Fields]",
+          "rs115812777[All Fields]",
+          "rs116155456[All Fields]",
+          "rs112070427[All Fields]",
+          "rs11913728[All Fields]",
+          "rs116641021[All Fields]",
+          "rs2228619[All Fields]",
+          "rs79923828[All Fields]",
+          "rs115801300[All Fields]",
+          "rs114289284[All Fields]",
+          "rs5750728[All Fields]",
+          "rs114948690[All Fields]",
+          "rs115302874[All Fields]",
+          "rs115365592[All Fields]",
+          "rs5995793[All Fields]",
+          "rs5995794[All Fields]",
+          "rs114043304[All Fields]"
+        ],
+        "fieldsnotfound": []
+      }
+    }
+  },
+  "esummary": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "36376": {
+        "uid": "36376",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000036376",
+        "accession_version": "VCV000036376.19",
+        "title": "NM_005534.4(IFNGR2):c.173C>G (p.Thr58Arg)",
+        "variation_set": [
+          {
+            "measure_id": "45039",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA214025"
+              },
+              {
+                "db_source": "UniProtKB",
+                "db_id": "P38484#VAR_020003"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "4986958"
+              }
+            ],
+            "variation_name": "NM_005534.4(IFNGR2):c.173C>G (p.Thr58Arg)",
+            "cdna_change": "c.173C>G",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "21",
+                "band": "21q22.11",
+                "start": "33414987",
+                "stop": "33414987",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33414987",
+                "display_stop": "33414987",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "21",
+                "band": "21q22.11",
+                "start": "34787294",
+                "stop": "34787294",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "34787294",
+                "display_stop": "34787294",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.04587",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.04896",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.05290",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.03994",
+                "minor_allele": "G"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000021.9:33414986:C:G",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV007876410",
+            "SCV001838382",
+            "SCV005307735",
+            "SCV000052700",
+            "SCV000655050"
+          ],
+          "rcv": [
+            "RCV000030045",
+            "RCV000528693",
+            "RCV001610298",
+            "RCV006905128"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign/Likely benign",
+          "last_evaluated": "2026/02/01 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "319547"
+                },
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "319574"
+                },
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C4013947"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0013953"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "614889"
+                }
+              ],
+              "trait_name": "Immunodeficiency 28"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "CN169374"
+                }
+              ],
+              "trait_name": "not specified"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C1112429"
+                }
+              ],
+              "trait_name": "Interferon gamma receptor deficiency"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "IFNGR2",
+        "chr_sort": "21",
+        "location_sort": "00000000000033414987",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "IFNGR2",
+            "geneid": "3460",
+            "strand": "+",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant"
+        ],
+        "protein_change": "T58R, T77R",
+        "fda_recognized_database": ""
+      },
+      "95174": {
+        "uid": "95174",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000095174",
+        "accession_version": "VCV000095174.27",
+        "title": "NM_133642.5(LARGE1):c.309C>T (p.Ser103=)",
+        "variation_set": [
+          {
+            "measure_id": "101074",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA285638"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "59349720"
+              }
+            ],
+            "variation_name": "NM_133642.5(LARGE1):c.309C>T (p.Ser103=)",
+            "cdna_change": "c.309C>T",
+            "aliases": [
+              "p.S103S:TCC>TCT",
+              "p.Ser103="
+            ],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "33650466",
+                "stop": "33650466",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33650466",
+                "display_stop": "33650466",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "34046452",
+                "stop": "34046452",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "34046452",
+                "display_stop": "34046452",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00173",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00457",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00564",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01803",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01920",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.01988",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.02014",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.02276",
+                "minor_allele": "A"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:33650465:G:A",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV007298325",
+            "SCV000193514",
+            "SCV000310642",
+            "SCV000196852",
+            "SCV005210394",
+            "SCV000113088",
+            "SCV000638998",
+            "SCV000438175",
+            "SCV000438174",
+            "SCV007327621"
+          ],
+          "rcv": [
+            "RCV000081180",
+            "RCV000320123",
+            "RCV000544713",
+            "RCV004703226"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign/Likely benign",
+          "last_evaluated": "2026/02/01 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "588"
+                },
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "899"
+                },
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3150414"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0013158"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "613154"
+                }
+              ],
+              "trait_name": "Muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A6"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C1837229"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0012138"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "608840"
+                }
+              ],
+              "trait_name": "Muscular dystrophy-dystroglycanopathy type B6"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "CN169374"
+                }
+              ],
+              "trait_name": "not specified"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "LARGE1",
+        "chr_sort": "22",
+        "location_sort": "00000000000033650466",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "LARGE1",
+            "geneid": "9215",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "402527": {
+        "uid": "402527",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000402527",
+        "accession_version": "VCV000402527.23",
+        "title": "NM_001282225.2(ADA2):c.1359T>C (p.Tyr453=)",
+        "variation_set": [
+          {
+            "measure_id": "390370",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10087891"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "7289170"
+              }
+            ],
+            "variation_name": "NM_001282225.2(ADA2):c.1359T>C (p.Tyr453=)",
+            "cdna_change": "c.1359T>C",
+            "aliases": [
+              "p.Tyr453="
+            ],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.1",
+                "start": "17181903",
+                "stop": "17181903",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "17181903",
+                "display_stop": "17181903",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.1",
+                "start": "17662793",
+                "stop": "17662793",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "17662793",
+                "display_stop": "17662793",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.25578",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.25647",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.26803",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.27929",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.28593",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.30209",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.31018",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.19189",
+                "minor_allele": "G"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:17181902:A:G",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV000538657",
+            "SCV001927175",
+            "SCV004102336",
+            "SCV001936358",
+            "SCV001953884",
+            "SCV005278230",
+            "SCV002075277",
+            "SCV007319504",
+            "SCV007344921",
+            "SCV001720904",
+            "SCV007881131"
+          ],
+          "rcv": [
+            "RCV000454823",
+            "RCV001513310",
+            "RCV001707690"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign/Likely benign",
+          "last_evaluated": "2026/02/04 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "404553"
+                },
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3887654"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0014306"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "615688"
+                }
+              ],
+              "trait_name": "Deficiency of adenosine deaminase 2"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "CN169374"
+                }
+              ],
+              "trait_name": "not specified"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "ADA2",
+        "chr_sort": "22",
+        "location_sort": "00000000000017181903",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "ADA2",
+            "geneid": "51816",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "478324": {
+        "uid": "478324",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000478324",
+        "accession_version": "VCV000478324.41",
+        "title": "NM_203446.3(SYNJ1):c.1030G>A (p.Ala344Thr)",
+        "variation_set": [
+          {
+            "measure_id": "471126",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10003981"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "114942253"
+              }
+            ],
+            "variation_name": "NM_203446.3(SYNJ1):c.1030G>A (p.Ala344Thr)",
+            "cdna_change": "c.1030G>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "21",
+                "band": "21q22.11",
+                "start": "32685836",
+                "stop": "32685836",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "32685836",
+                "display_stop": "32685836",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "21",
+                "band": "21q22.11",
+                "start": "34058146",
+                "stop": "34058146",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "34058146",
+                "display_stop": "34058146",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00059",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00066",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00208",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00027",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00244",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00255",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00281",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00240",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000021.9:32685835:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001146046",
+            "SCV001787612",
+            "SCV000660123",
+            "SCV004961669",
+            "SCV004772472",
+            "SCV004153102",
+            "SCV007876262"
+          ],
+          "rcv": [
+            "RCV000535919",
+            "RCV001086242",
+            "RCV003952905",
+            "RCV004024435",
+            "RCV006913240"
+          ]
+        },
+        "germline_classification": {
+          "description": "Likely benign",
+          "last_evaluated": "2026/02/03 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "CN169374"
+                }
+              ],
+              "trait_name": "not specified"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C4479313"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0033362"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "617389"
+                }
+              ],
+              "trait_name": "Developmental and epileptic encephalopathy, 53"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "Orphanet",
+                  "db_id": "391411"
+                },
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3809824"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0014233"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "615530"
+                }
+              ],
+              "trait_name": "Early-onset Parkinson disease 20"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C0950123"
+                },
+                {
+                  "db_source": "MeSH",
+                  "db_id": "D030342"
+                }
+              ],
+              "trait_name": "Inborn genetic diseases"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "SYNJ1",
+        "chr_sort": "21",
+        "location_sort": "00000000000032685836",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "SYNJ1",
+            "geneid": "8867",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant"
+        ],
+        "protein_change": "A383T, A344T",
+        "fda_recognized_database": ""
+      },
+      "703381": {
+        "uid": "703381",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000703381",
+        "accession_version": "VCV000703381.17",
+        "title": "NM_133642.5(LARGE1):c.2256C>T (p.Ala752=)",
+        "variation_set": [
+          {
+            "measure_id": "694719",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10202540"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "114246562"
+              }
+            ],
+            "variation_name": "NM_133642.5(LARGE1):c.2256C>T (p.Ala752=)",
+            "cdna_change": "c.2256C>T",
+            "aliases": [
+              "p.Ala752="
+            ],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "33274442",
+                "stop": "33274442",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33274442",
+                "display_stop": "33274442",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "33670428",
+                "stop": "33670428",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33670428",
+                "display_stop": "33670428",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00011",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00011",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00013",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00015",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00016",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00040",
+                "minor_allele": "A"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:33274441:G:A",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001791012",
+            "SCV007327608",
+            "SCV001014875"
+          ],
+          "rcv": [
+            "RCV000872964",
+            "RCV001567348"
+          ]
+        },
+        "germline_classification": {
+          "description": "Likely benign",
+          "last_evaluated": "2025/07/11 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C1837229"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0012138"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "608840"
+                }
+              ],
+              "trait_name": "Muscular dystrophy-dystroglycanopathy type B6"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "LARGE1",
+        "chr_sort": "22",
+        "location_sort": "00000000000033274442",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "LARGE1",
+            "geneid": "9215",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "709199": {
+        "uid": "709199",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000709199",
+        "accession_version": "VCV000709199.4",
+        "title": "NM_001670.3(ARVCF):c.2499G>A (p.Lys833=)",
+        "variation_set": [
+          {
+            "measure_id": "729032",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10105086"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "114971216"
+              }
+            ],
+            "variation_name": "NM_001670.3(ARVCF):c.2499G>A (p.Lys833=)",
+            "cdna_change": "c.2499G>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19972976",
+                "stop": "19972976",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19972976",
+                "display_stop": "19972976",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19960499",
+                "stop": "19960499",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19960499",
+                "display_stop": "19960499",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00322",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00415",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00444",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00807",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00871",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00802",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00833",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00799",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:19972975:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001023675",
+            "SCV005275371"
+          ],
+          "rcv": [
+            "RCV000880569"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2018/04/04 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "ARVCF",
+        "chr_sort": "22",
+        "location_sort": "00000000000019972976",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "ARVCF",
+            "geneid": "421",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "709520": {
+        "uid": "709520",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000709520",
+        "accession_version": "VCV000709520.10",
+        "title": "NM_153682.3(PIGP):c.327A>C (p.Pro109=)",
+        "variation_set": [
+          {
+            "measure_id": "728903",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10021032"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "73901831"
+              }
+            ],
+            "variation_name": "NM_153682.3(PIGP):c.327A>C (p.Pro109=)",
+            "cdna_change": "c.327A>C",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "21",
+                "band": "21q22.13",
+                "start": "37065660",
+                "stop": "37065660",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "37065660",
+                "display_stop": "37065660",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "21",
+                "band": "21q22.13",
+                "start": "38437960",
+                "stop": "38437960",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "38437960",
+                "display_stop": "38437960",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00066",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00172",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00815",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00230",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00666",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00700",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00735",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00938",
+                "minor_allele": "G"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000021.9:37065659:T:G",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001024072"
+          ],
+          "rcv": [
+            "RCV000880941"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2026/02/02 00:00",
+          "review_status": "criteria provided, single submitter",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "PIGP",
+        "chr_sort": "21",
+        "location_sort": "00000000000037065660",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "PIGP",
+            "geneid": "51227",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "710905": {
+        "uid": "710905",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000710905",
+        "accession_version": "VCV000710905.30",
+        "title": "NM_003325.4(HIRA):c.609G>A (p.Thr203=)",
+        "variation_set": [
+          {
+            "measure_id": "729019",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10099897"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "9618556"
+              }
+            ],
+            "variation_name": "NM_003325.4(HIRA):c.609G>A (p.Thr203=)",
+            "cdna_change": "c.609G>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19396832",
+                "stop": "19396832",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19396832",
+                "display_stop": "19396832",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19384355",
+                "stop": "19384355",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19384355",
+                "display_stop": "19384355",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00325",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00331",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00377",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00200",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:19396831:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001025825",
+            "SCV004740545",
+            "SCV004152102",
+            "SCV005275209",
+            "SCV007882821"
+          ],
+          "rcv": [
+            "RCV000882578",
+            "RCV004530914",
+            "RCV006905646"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign/Likely benign",
+          "last_evaluated": "2024/11/21 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "CN169374"
+                }
+              ],
+              "trait_name": "not specified"
+            },
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "HIRA",
+        "chr_sort": "22",
+        "location_sort": "00000000000019396832",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "HIRA",
+            "geneid": "7290",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "712286": {
+        "uid": "712286",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000712286",
+        "accession_version": "VCV000712286.4",
+        "title": "NM_134269.3(SMTN):c.710C>T (p.Pro237Leu)",
+        "variation_set": [
+          {
+            "measure_id": "729146",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10187661"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "113930388"
+              }
+            ],
+            "variation_name": "NM_134269.3(SMTN):c.710C>T (p.Pro237Leu)",
+            "cdna_change": "c.710C>T",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q12.2",
+                "start": "31089937",
+                "stop": "31089937",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "31089937",
+                "display_stop": "31089937",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q12.2",
+                "start": "31485923",
+                "stop": "31485923",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "31485923",
+                "display_stop": "31485923",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00102",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00266",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00442",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01082",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.01147",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01159",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.01177",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.01418",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:31089936:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001027553",
+            "SCV005275426"
+          ],
+          "rcv": [
+            "RCV000884196"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2018/09/11 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "SMTN",
+        "chr_sort": "22",
+        "location_sort": "00000000000031089937",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "SMTN",
+            "geneid": "6525",
+            "strand": "+",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant",
+          "5 prime UTR variant",
+          "non-coding transcript variant"
+        ],
+        "protein_change": "P237L, P291L, P293L, P331L",
+        "fda_recognized_database": ""
+      },
+      "714835": {
+        "uid": "714835",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000714835",
+        "accession_version": "VCV000714835.7",
+        "title": "NM_003325.4(HIRA):c.2799C>T (p.His933=)",
+        "variation_set": [
+          {
+            "measure_id": "729016",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10099270"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "34000365"
+              }
+            ],
+            "variation_name": "NM_003325.4(HIRA):c.2799C>T (p.His933=)",
+            "cdna_change": "c.2799C>T",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19340928",
+                "stop": "19340928",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19340928",
+                "display_stop": "19340928",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19353405",
+                "stop": "19353405",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19353405",
+                "display_stop": "19353405",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00134",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00319",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00344",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00786",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00836",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00898",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.01015",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00699",
+                "minor_allele": "A"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:19353404:G:A",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001030757",
+            "SCV004723967",
+            "SCV005275193"
+          ],
+          "rcv": [
+            "RCV000887209",
+            "RCV004530942"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2019/12/31 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "HIRA",
+        "chr_sort": "22",
+        "location_sort": "00000000000019353405",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "HIRA",
+            "geneid": "7290",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "725856": {
+        "uid": "725856",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000725856",
+        "accession_version": "VCV000725856.33",
+        "title": "NM_002608.4(PDGFB):c.262A>G (p.Ile88Val)",
+        "variation_set": [
+          {
+            "measure_id": "742909",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10240161"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "17565"
+              }
+            ],
+            "variation_name": "NM_002608.4(PDGFB):c.262A>G (p.Ile88Val)",
+            "cdna_change": "c.262A>G",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q13.1",
+                "start": "39231816",
+                "stop": "39231816",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "39231816",
+                "display_stop": "39231816",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q13.1",
+                "start": "39627821",
+                "stop": "39627821",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "39627821",
+                "display_stop": "39627821",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00019",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00061",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00088",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00200",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00212",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00227",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00232",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00280",
+                "minor_allele": "C"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:39231815:T:C",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001934830",
+            "SCV001044283",
+            "SCV004147904",
+            "SCV008038558"
+          ],
+          "rcv": [
+            "RCV000899986",
+            "RCV007038486"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign/Likely benign",
+          "last_evaluated": "2026/01/15 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            },
+            {
+              "trait_xrefs": [],
+              "trait_name": "PDGFB-related disorder"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "PDGFB",
+        "chr_sort": "22",
+        "location_sort": "00000000000039231816",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "PDGFB",
+            "geneid": "5155",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant"
+        ],
+        "protein_change": "I73V, I88V",
+        "fda_recognized_database": ""
+      },
+      "783879": {
+        "uid": "783879",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000783879",
+        "accession_version": "VCV000783879.5",
+        "title": "NM_005239.6(ETS2):c.1179C>T (p.Leu393=)",
+        "variation_set": [
+          {
+            "measure_id": "717206",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10025690"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "116476013"
+              }
+            ],
+            "variation_name": "NM_005239.6(ETS2):c.1179C>T (p.Leu393=)",
+            "cdna_change": "c.1179C>T",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "21",
+                "band": "21q22.2",
+                "start": "38821689",
+                "stop": "38821689",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "38821689",
+                "display_stop": "38821689",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "21",
+                "band": "21q22.2",
+                "start": "40193613",
+                "stop": "40193613",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "40193613",
+                "display_stop": "40193613",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00139",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00103",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00045",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00047",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00109",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00034",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00146",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00100",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000021.9:38821688:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001112759",
+            "SCV005310620"
+          ],
+          "rcv": [
+            "RCV000965489"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2019/12/31 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "ETS2",
+        "chr_sort": "21",
+        "location_sort": "00000000000038821689",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "ETS2",
+            "geneid": "2114",
+            "strand": "+",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "786695": {
+        "uid": "786695",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000786695",
+        "accession_version": "VCV000786695.5",
+        "title": "NM_001282112.2(TOP3B):c.1338C>T (p.Thr446=)",
+        "variation_set": [
+          {
+            "measure_id": "717341",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10125635"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "115446312"
+              }
+            ],
+            "variation_name": "NM_001282112.2(TOP3B):c.1338C>T (p.Thr446=)",
+            "cdna_change": "c.1338C>T",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.22",
+                "start": "21962760",
+                "stop": "21962760",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "21962760",
+                "display_stop": "21962760",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.22",
+                "start": "22317132",
+                "stop": "22317132",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "22317132",
+                "display_stop": "22317132",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00058",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00155",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00172",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00594",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00647",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00661",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00692",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00479",
+                "minor_allele": "A"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:21962759:G:A",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001116266",
+            "SCV004745652"
+          ],
+          "rcv": [
+            "RCV000968792",
+            "RCV003928452"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2018/04/10 00:00",
+          "review_status": "criteria provided, single submitter",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "TOP3B",
+        "chr_sort": "22",
+        "location_sort": "00000000000021962760",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "TOP3B",
+            "geneid": "8940",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant",
+          "non-coding transcript variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "789863": {
+        "uid": "789863",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV000789863",
+        "accession_version": "VCV000789863.3",
+        "title": "NM_001670.3(ARVCF):c.2414C>T (p.Ala805Val)",
+        "variation_set": [
+          {
+            "measure_id": "717313",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10105160"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "115736959"
+              }
+            ],
+            "variation_name": "NM_001670.3(ARVCF):c.2414C>T (p.Ala805Val)",
+            "cdna_change": "c.2414C>T",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19973143",
+                "stop": "19973143",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19973143",
+                "display_stop": "19973143",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.21",
+                "start": "19960666",
+                "stop": "19960666",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "19960666",
+                "display_stop": "19960666",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00128",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00292",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00389",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01245",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.01311",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.01320",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.01466",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.01278",
+                "minor_allele": "A"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:19973142:G:A",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001120283"
+          ],
+          "rcv": [
+            "RCV000972563"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2018/07/04 00:00",
+          "review_status": "criteria provided, single submitter",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "ARVCF",
+        "chr_sort": "22",
+        "location_sort": "00000000000019973143",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "ARVCF",
+            "geneid": "421",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant"
+        ],
+        "protein_change": "A805V",
+        "fda_recognized_database": ""
+      },
+      "1230435": {
+        "uid": "1230435",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV001230435",
+        "accession_version": "VCV001230435.4",
+        "title": "NM_001318104.2(GAL3ST1):c.85G>A (p.Val29Met)",
+        "variation_set": [
+          {
+            "measure_id": "1219140",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10183686"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "2267161"
+              }
+            ],
+            "variation_name": "NM_001318104.2(GAL3ST1):c.85G>A (p.Val29Met)",
+            "cdna_change": "c.85G>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q12.2",
+                "start": "30557308",
+                "stop": "30557308",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "30557308",
+                "display_stop": "30557308",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q12.2",
+                "start": "30953295",
+                "stop": "30953295",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "30953295",
+                "display_stop": "30953295",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.30283",
+                "minor_allele": ""
+              },
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.30654",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.32971",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.33669",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.30990",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:30557307:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV001841835",
+            "SCV005273999"
+          ],
+          "rcv": [
+            "RCV001614892"
+          ]
+        },
+        "germline_classification": {
+          "description": "Benign",
+          "last_evaluated": "2021/02/24 00:00",
+          "review_status": "criteria provided, multiple submitters, no conflicts",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C3661900"
+                }
+              ],
+              "trait_name": "not provided"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "GAL3ST1",
+        "chr_sort": "22",
+        "location_sort": "00000000000030557308",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "GAL3ST1",
+            "geneid": "9514",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "missense variant"
+        ],
+        "protein_change": "V29M, V54M",
+        "fda_recognized_database": ""
+      },
+      "1430579": {
+        "uid": "1430579",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV001430579",
+        "accession_version": "VCV001430579.8",
+        "title": "NM_133642.5(LARGE1):c.2256C>A (p.Ala752=)",
+        "variation_set": [
+          {
+            "measure_id": "1471113",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA514411882"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "114246562"
+              }
+            ],
+            "variation_name": "NM_133642.5(LARGE1):c.2256C>A (p.Ala752=)",
+            "cdna_change": "c.2256C>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "33274442",
+                "stop": "33274442",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33274442",
+                "display_stop": "33274442",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q12.3",
+                "start": "33670428",
+                "stop": "33670428",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "33670428",
+                "display_stop": "33670428",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:33274441:G:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV002201247"
+          ],
+          "rcv": [
+            "RCV001971867"
+          ]
+        },
+        "germline_classification": {
+          "description": "Likely benign",
+          "last_evaluated": "2025/11/11 00:00",
+          "review_status": "criteria provided, single submitter",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [
+                {
+                  "db_source": "MedGen",
+                  "db_id": "C1837229"
+                },
+                {
+                  "db_source": "MONDO",
+                  "db_id": "MONDO:0012138"
+                },
+                {
+                  "db_source": "OMIM",
+                  "db_id": "608840"
+                }
+              ],
+              "trait_name": "Muscular dystrophy-dystroglycanopathy type B6"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "LARGE1",
+        "chr_sort": "22",
+        "location_sort": "00000000000033274442",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "LARGE1",
+            "geneid": "9215",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "3043387": {
+        "uid": "3043387",
+        "obj_type": "single nucleotide variant",
+        "accession": "VCV003043387",
+        "accession_version": "VCV003043387.2",
+        "title": "NM_001282112.2(TOP3B):c.558G>A (p.Leu186=)",
+        "variation_set": [
+          {
+            "measure_id": "3214749",
+            "variation_xrefs": [
+              {
+                "db_source": "ClinGen",
+                "db_id": "CA10125920"
+              },
+              {
+                "db_source": "dbSNP",
+                "db_id": "116048331"
+              }
+            ],
+            "variation_name": "NM_001282112.2(TOP3B):c.558G>A (p.Leu186=)",
+            "cdna_change": "c.558G>A",
+            "aliases": [],
+            "variation_loc": [
+              {
+                "status": "current",
+                "assembly_name": "GRCh38",
+                "chr": "22",
+                "band": "22q11.22",
+                "start": "21970233",
+                "stop": "21970233",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "21970233",
+                "display_stop": "21970233",
+                "assembly_acc_ver": "GCF_000001405.38",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              },
+              {
+                "status": "previous",
+                "assembly_name": "GRCh37",
+                "chr": "22",
+                "band": "22q11.22",
+                "start": "22324605",
+                "stop": "22324605",
+                "inner_start": "",
+                "inner_stop": "",
+                "outer_start": "",
+                "outer_stop": "",
+                "display_start": "22324605",
+                "display_stop": "22324605",
+                "assembly_acc_ver": "GCF_000001405.25",
+                "annotation_release": "",
+                "alt": "",
+                "ref": ""
+              }
+            ],
+            "allele_freq_set": [
+              {
+                "source": "Exome Aggregation Consortium (ExAC)",
+                "value": "0.00003",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD), exomes",
+                "value": "0.00004",
+                "minor_allele": ""
+              },
+              {
+                "source": "The Genome Aggregation Database (gnomAD)",
+                "value": "0.00005",
+                "minor_allele": ""
+              },
+              {
+                "source": "Trans-Omics for Precision Medicine (TOPMed)",
+                "value": "0.00005",
+                "minor_allele": ""
+              },
+              {
+                "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+                "value": "0.00008",
+                "minor_allele": ""
+              },
+              {
+                "source": "1000 Genomes Project",
+                "value": "0.00040",
+                "minor_allele": "T"
+              }
+            ],
+            "variant_type": "single nucleotide variant",
+            "canonical_spdi": "NC_000022.11:21970232:C:T",
+            "common_name": ""
+          }
+        ],
+        "supporting_submissions": {
+          "scv": [
+            "SCV004752797"
+          ],
+          "rcv": [
+            "RCV003934172"
+          ]
+        },
+        "germline_classification": {
+          "description": "Likely benign",
+          "last_evaluated": "2019/07/01 00:00",
+          "review_status": "no assertion criteria provided",
+          "fda_recognized_database": "",
+          "trait_set": [
+            {
+              "trait_xrefs": [],
+              "trait_name": "TOP3B-related disorder"
+            }
+          ]
+        },
+        "clinical_impact_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "oncogenicity_classification": {
+          "description": "",
+          "last_evaluated": "1/01/01 00:00",
+          "review_status": "",
+          "fda_recognized_database": "",
+          "trait_set": []
+        },
+        "record_status": "",
+        "gene_sort": "TOP3B",
+        "chr_sort": "22",
+        "location_sort": "00000000000021970233",
+        "variation_set_name": "",
+        "variation_set_id": "",
+        "genes": [
+          {
+            "symbol": "TOP3B",
+            "geneid": "8940",
+            "strand": "-",
+            "source": "submitted"
+          }
+        ],
+        "molecular_consequence_list": [
+          "synonymous variant",
+          "non-coding transcript variant"
+        ],
+        "protein_change": "",
+        "fda_recognized_database": ""
+      },
+      "uids": [
+        "3043387",
+        "1430579",
+        "1230435",
+        "789863",
+        "786695",
+        "783879",
+        "725856",
+        "714835",
+        "712286",
+        "710905",
+        "709520",
+        "709199",
+        "703381",
+        "478324",
+        "402527",
+        "95174",
+        "36376"
+      ]
+    }
+  }
+}
