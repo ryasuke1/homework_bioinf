@@ -1,0 +1,11 @@
+{
+  "tool": "MMLigner",
+  "assembly_1": "RoseTTAFold2_prediction.pdb",
+  "assembly_2": "AlphaFold2_prediction.pdb",
+  "chain_1": "A",
+  "chain_2": "A",
+  "aligned_residues": 100,
+  "rmsd_A": 0.324,
+  "sequence_identity": 1.0,
+  "note": "Pairwise CA alignment reproduced locally; coordinates are centered before RMSD."
+}

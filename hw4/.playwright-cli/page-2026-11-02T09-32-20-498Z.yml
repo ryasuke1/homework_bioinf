@@ -1,0 +1,1544 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e6]:
+          - link "Ensembl home page":
+            - /url: /
+            - img [ref=f1e7] [cursor=pointer]
+        - link [aria-hidden] [ref=f1e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e14]:
+          - generic [ref=f1e15]: Release 2026-07
+          - link "© EMBL-EBI" [ref=f1e17] [cursor=pointer]:
+            - /url: https://www.ebi.ac.uk
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: Genome data & annotation
+        - link "Archives" [ref=f1e20] [cursor=pointer]:
+          - /url: /help/articles/archives
+        - link "Contact us" [ref=f1e21] [cursor=pointer]:
+          - /url: /contact-us
+    - generic [ref=f1e22]:
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]:
+          - link "Site search" [ref=f1e26] [cursor=pointer]:
+            - /url: /search
+          - link "Genome selector" [ref=f1e31] [cursor=pointer]:
+            - /url: /genome-selector
+        - generic [ref=f1e37]:
+          - link "Genome browser" [ref=f1e38] [cursor=pointer]:
+            - /url: /genome-browser
+          - link "Alignments viewer" [ref=f1e43] [cursor=pointer]:
+            - /url: /structural-variants
+        - link "Feature explorer" [ref=f1e50] [cursor=pointer]:
+          - /url: /feature-explorer
+        - link "BLAST" [ref=f1e57] [cursor=pointer]:
+          - /url: /tools/blast
+        - link "Help & documentation" [ref=f1e69] [cursor=pointer]:
+          - /url: /help
+      - generic [ref=f1e74]:
+        - link "About the project" [ref=f1e75] [cursor=pointer]:
+          - /url: /about
+          - text: About theproject
+        - img "Ensembl mark" [ref=f1e78]
+  - generic [ref=f1e131]:
+    - generic [ref=f1e132]:
+      - generic [ref=f1e133]: Tools
+      - generic [ref=f1e139]:
+        - button "Help" [ref=f1e140] [cursor=pointer]
+        - button [ref=f1e146] [cursor=pointer]
+    - generic [ref=f1e266]:
+      - generic [ref=f1e267]: Due to scheduled infrastructure maintenance, the BLAST and VEP tools will be unavailable from 8:00 AM GMT on November 3rd until the afternoon of November 5th.
+      - generic [ref=f1e269]:
+        - img "Ensembl VEP logo" [ref=f1e270]
+        - link "New job" [ref=f1e271] [cursor=pointer]:
+          - /url: /tools/vep
+        - generic [ref=f1e272]: Results are available for 7 days from submission. Submissions are available and can be rerun for 28 days.
+        - generic [ref=f1e273]: Variant Effect Predictor
+        - link "Jobs list" [ref=f1e309] [cursor=pointer]:
+          - /url: /tools/vep/submissions
+    - generic [ref=f1e310]:
+      - generic [ref=f1e311]:
+        - generic [ref=f1e312]: Ensembl VEP analysis
+        - generic [ref=f1e313]: Submission 1g7JyMdYGNzEHA
+        - button "Edit/rerun" [ref=f1e315] [cursor=pointer]
+        - generic [ref=f1e316]: 2026-11-02, 09:30 GMT
+        - generic [ref=f1e317]:
+          - button "Delete this submission" [ref=f1e318] [cursor=pointer]
+          - button "Show download options" [ref=f1e321] [cursor=pointer]
+          - link "Results":
+            - /url: /tools/vep/submissions/1g7JyMdYGNzEHA
+      - generic [ref=f1e324]:
+        - generic [ref=f1e325]:
+          - generic [ref=f1e326]: HumanGRCh38.p14
+          - generic [ref=f1e327]: Pasted data
+          - generic [ref=f1e328]:
+            - combobox [ref=f1e330]:
+              - option "10"
+              - option "50"
+              - option "100" [selected]
+            - generic [ref=f1e331]: per page
+          - generic [ref=f1e332]:
+            - button [disabled] [ref=f1e333]
+            - textbox [disabled] [ref=f1e337]: "1"
+            - text: of 1
+            - button [disabled] [ref=f1e338]
+          - button "Filters" [ref=f1e342] [cursor=pointer]
+        - table [ref=f1e347]:
+          - rowgroup [ref=f1e348]:
+            - row [ref=f1e349]:
+              - columnheader "Variant" [ref=f1e350]
+              - columnheader "Ref" [ref=f1e351]
+              - columnheader "Location" [ref=f1e352]
+              - columnheader "Alt allele" [ref=f1e353]
+              - columnheader "Genes" [ref=f1e354]
+              - columnheader "Transcripts" [ref=f1e355]
+              - columnheader "Predicted molecular consequence" [ref=f1e356]
+              - columnheader "Annotations" [ref=f1e357]
+          - rowgroup [ref=f1e358]:
+            - row [ref=f1e359]:
+              - cell "rs10576 SNV" [ref=f1e360]:
+                - generic [ref=f1e361]: rs10576
+                - generic [ref=f1e362]: SNV
+              - cell "T" [ref=f1e363]
+              - cell [ref=f1e364]:
+                - button "21:25,592,860" [ref=f1e365] [cursor=pointer]
+              - cell "C" [ref=f1e366]
+              - cell "MRPL39 ENSG00000154719.16 reverse strand" [ref=f1e367]:
+                - generic [ref=f1e368]:
+                  - generic [ref=f1e369]: MRPL39
+                  - button "ENSG00000154719.16" [ref=f1e370] [cursor=pointer]
+                - generic [ref=f1e371]: reverse strand
+              - cell "ENST00000352957.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e372]:
+                - button "ENST00000352957.9" [ref=f1e374] [cursor=pointer]
+                - generic [ref=f1e375]: protein_coding
+                - generic [ref=f1e376]:
+                  - generic [ref=f1e377]: MANE Select
+                  - generic [ref=f1e378]: GENCODE Primary
+                  - generic [ref=f1e379]: Canonical
+                - button "+ 33 transcripts" [ref=f1e381] [cursor=pointer]:
+                  - generic [ref=f1e382]: + 33
+                  - generic [ref=f1e383]: transcripts
+              - cell "synonymous_variant" [ref=f1e384]
+              - cell [ref=f1e389]
+            - row [ref=f1e390]:
+              - cell "rs1057885 SNV" [ref=f1e391]:
+                - generic [ref=f1e392]: rs1057885
+                - generic [ref=f1e393]: SNV
+              - cell "T" [ref=f1e394]
+              - cell [ref=f1e395]:
+                - button "21:25,592,893" [ref=f1e396] [cursor=pointer]
+              - cell "C" [ref=f1e397]
+              - cell "MRPL39 ENSG00000154719.16 reverse strand" [ref=f1e398]:
+                - generic [ref=f1e399]:
+                  - generic [ref=f1e400]: MRPL39
+                  - button "ENSG00000154719.16" [ref=f1e401] [cursor=pointer]
+                - generic [ref=f1e402]: reverse strand
+              - cell "ENST00000352957.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e403]:
+                - button "ENST00000352957.9" [ref=f1e405] [cursor=pointer]
+                - generic [ref=f1e406]: protein_coding
+                - generic [ref=f1e407]:
+                  - generic [ref=f1e408]: MANE Select
+                  - generic [ref=f1e409]: GENCODE Primary
+                  - generic [ref=f1e410]: Canonical
+                - button "+ 33 transcripts" [ref=f1e412] [cursor=pointer]:
+                  - generic [ref=f1e413]: + 33
+                  - generic [ref=f1e414]: transcripts
+              - cell "synonymous_variant" [ref=f1e415]
+              - cell [ref=f1e420]
+            - row [ref=f1e421]:
+              - cell "rs7278168 SNV" [ref=f1e422]:
+                - generic [ref=f1e423]: rs7278168
+                - generic [ref=f1e424]: SNV
+              - cell "C" [ref=f1e425]
+              - cell [ref=f1e426]:
+                - button "21:25,603,910" [ref=f1e427] [cursor=pointer]
+              - cell "T" [ref=f1e428]
+              - cell "MRPL39 ENSG00000154719.16 reverse strand" [ref=f1e429]:
+                - generic [ref=f1e430]:
+                  - generic [ref=f1e431]: MRPL39
+                  - button "ENSG00000154719.16" [ref=f1e432] [cursor=pointer]
+                - generic [ref=f1e433]: reverse strand
+              - cell "ENST00000352957.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e434]:
+                - button "ENST00000352957.9" [ref=f1e436] [cursor=pointer]
+                - generic [ref=f1e437]: protein_coding
+                - generic [ref=f1e438]:
+                  - generic [ref=f1e439]: MANE Select
+                  - generic [ref=f1e440]: GENCODE Primary
+                  - generic [ref=f1e441]: Canonical
+                - button "+ 33 transcripts" [ref=f1e443] [cursor=pointer]:
+                  - generic [ref=f1e444]: + 33
+                  - generic [ref=f1e445]: transcripts
+              - cell "synonymous_variant" [ref=f1e446]
+              - cell [ref=f1e451]
+            - row [ref=f1e452]:
+              - cell "rs3989369 SNV" [ref=f1e453]:
+                - generic [ref=f1e454]: rs3989369
+                - generic [ref=f1e455]: SNV
+              - cell "A" [ref=f1e456]
+              - cell [ref=f1e457]:
+                - button "21:25,606,638" [ref=f1e458] [cursor=pointer]
+              - cell "G" [ref=f1e459]
+              - cell "MRPL39 ENSG00000154719.16 reverse strand" [ref=f1e460]:
+                - generic [ref=f1e461]:
+                  - generic [ref=f1e462]: MRPL39
+                  - button "ENSG00000154719.16" [ref=f1e463] [cursor=pointer]
+                - generic [ref=f1e464]: reverse strand
+              - cell "ENST00000352957.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e465]:
+                - button "ENST00000352957.9" [ref=f1e467] [cursor=pointer]
+                - generic [ref=f1e468]: protein_coding
+                - generic [ref=f1e469]:
+                  - generic [ref=f1e470]: MANE Select
+                  - generic [ref=f1e471]: GENCODE Primary
+                  - generic [ref=f1e472]: Canonical
+                - button "+ 33 transcripts" [ref=f1e474] [cursor=pointer]:
+                  - generic [ref=f1e475]: + 33
+                  - generic [ref=f1e476]: transcripts
+              - cell "missense_variant" [ref=f1e477]
+              - cell [ref=f1e482]
+            - row [ref=f1e483]:
+              - cell "rs61735760 SNV" [ref=f1e484]:
+                - generic [ref=f1e485]: rs61735760
+                - generic [ref=f1e486]: SNV
+              - cell "C" [ref=f1e487]
+              - cell [ref=f1e488]:
+                - button "21:25,607,440" [ref=f1e489] [cursor=pointer]
+              - cell "T" [ref=f1e490]
+              - cell "MRPL39 ENSG00000154719.16 reverse strand" [ref=f1e491]:
+                - generic [ref=f1e492]:
+                  - generic [ref=f1e493]: MRPL39
+                  - button "ENSG00000154719.16" [ref=f1e494] [cursor=pointer]
+                - generic [ref=f1e495]: reverse strand
+              - cell "ENST00000352957.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e496]:
+                - button "ENST00000352957.9" [ref=f1e498] [cursor=pointer]
+                - generic [ref=f1e499]: protein_coding
+                - generic [ref=f1e500]:
+                  - generic [ref=f1e501]: MANE Select
+                  - generic [ref=f1e502]: GENCODE Primary
+                  - generic [ref=f1e503]: Canonical
+                - button "+ 33 transcripts" [ref=f1e505] [cursor=pointer]:
+                  - generic [ref=f1e506]: + 33
+                  - generic [ref=f1e507]: transcripts
+              - cell "synonymous_variant" [ref=f1e508]
+              - cell [ref=f1e513]
+            - row [ref=f1e514]:
+              - cell "rs114942253 SNV" [ref=f1e515]:
+                - generic [ref=f1e516]: rs114942253
+                - generic [ref=f1e517]: SNV
+              - cell "C" [ref=f1e518]
+              - cell [ref=f1e519]:
+                - button "21:32,685,836" [ref=f1e520] [cursor=pointer]
+              - cell "T" [ref=f1e521]
+              - cell "SYNJ1 ENSG00000159082.20 reverse strand" [ref=f1e522]:
+                - generic [ref=f1e523]:
+                  - generic [ref=f1e524]: SYNJ1
+                  - button "ENSG00000159082.20" [ref=f1e525] [cursor=pointer]
+                - generic [ref=f1e526]: reverse strand
+              - cell "ENST00000674351.1 protein_coding MANE Select GENCODE Primary Canonical + 12 transcripts" [ref=f1e527]:
+                - button "ENST00000674351.1" [ref=f1e529] [cursor=pointer]
+                - generic [ref=f1e530]: protein_coding
+                - generic [ref=f1e531]:
+                  - generic [ref=f1e532]: MANE Select
+                  - generic [ref=f1e533]: GENCODE Primary
+                  - generic [ref=f1e534]: Canonical
+                - button "+ 12 transcripts" [ref=f1e536] [cursor=pointer]:
+                  - generic [ref=f1e537]: + 12
+                  - generic [ref=f1e538]: transcripts
+              - cell "missense_variant" [ref=f1e539]
+              - cell [ref=f1e544]
+            - row [ref=f1e545]:
+              - cell "rs4986958 SNV" [ref=f1e546]:
+                - generic [ref=f1e547]: rs4986958
+                - generic [ref=f1e548]: SNV
+              - cell "C" [ref=f1e549]
+              - cell [ref=f1e550]:
+                - button "21:33,414,987" [ref=f1e551] [cursor=pointer]
+              - cell "G" [ref=f1e552]
+              - cell "IFNGR2 ENSG00000159128.18 forward strand" [ref=f1e553]:
+                - generic [ref=f1e554]:
+                  - generic [ref=f1e555]: IFNGR2
+                  - button "ENSG00000159128.18" [ref=f1e556] [cursor=pointer]
+                - generic [ref=f1e557]: forward strand
+              - cell "ENST00000290219.11 protein_coding MANE Select GENCODE Primary Canonical + 22 transcripts" [ref=f1e558]:
+                - button "ENST00000290219.11" [ref=f1e560] [cursor=pointer]
+                - generic [ref=f1e561]: protein_coding
+                - generic [ref=f1e562]:
+                  - generic [ref=f1e563]: MANE Select
+                  - generic [ref=f1e564]: GENCODE Primary
+                  - generic [ref=f1e565]: Canonical
+                - button "+ 22 transcripts" [ref=f1e567] [cursor=pointer]:
+                  - generic [ref=f1e568]: + 22
+                  - generic [ref=f1e569]: transcripts
+              - cell "missense_variant" [ref=f1e570]
+              - cell [ref=f1e575]
+            - row [ref=f1e576]:
+              - cell "rs73901831 SNV" [ref=f1e577]:
+                - generic [ref=f1e578]: rs73901831
+                - generic [ref=f1e579]: SNV
+              - cell "T" [ref=f1e580]
+              - cell [ref=f1e581]:
+                - button "21:37,065,660" [ref=f1e582] [cursor=pointer]
+              - cell "G" [ref=f1e583]
+              - cell "PIGP ENSG00000185808.16 reverse strand" [ref=f1e584]:
+                - generic [ref=f1e585]:
+                  - generic [ref=f1e586]: PIGP
+                  - button "ENSG00000185808.16" [ref=f1e587] [cursor=pointer]
+                - generic [ref=f1e588]: reverse strand
+              - cell "ENST00000360525.9 protein_coding MANE Select GENCODE Primary Canonical + 54 transcripts" [ref=f1e589]:
+                - button "ENST00000360525.9" [ref=f1e591] [cursor=pointer]
+                - generic [ref=f1e592]: protein_coding
+                - generic [ref=f1e593]:
+                  - generic [ref=f1e594]: MANE Select
+                  - generic [ref=f1e595]: GENCODE Primary
+                  - generic [ref=f1e596]: Canonical
+                - button "+ 54 transcripts" [ref=f1e598] [cursor=pointer]:
+                  - generic [ref=f1e599]: + 54
+                  - generic [ref=f1e600]: transcripts
+              - cell "synonymous_variant" [ref=f1e601]
+              - cell [ref=f1e606]
+            - row [ref=f1e607]:
+              - cell "rs113417859 SNV" [ref=f1e608]:
+                - generic [ref=f1e609]: rs113417859
+                - generic [ref=f1e610]: SNV
+              - cell "C" [ref=f1e611]
+              - cell [ref=f1e612]:
+                - button "21:38,819,624" [ref=f1e613] [cursor=pointer]
+              - cell "T" [ref=f1e614]
+              - cell "ETS2 ENSG00000157557.15 forward strand" [ref=f1e615]:
+                - generic [ref=f1e616]:
+                  - generic [ref=f1e617]: ETS2
+                  - button "ENSG00000157557.15" [ref=f1e618] [cursor=pointer]
+                - generic [ref=f1e619]: forward strand
+              - cell "ENST00000360938.8 protein_coding MANE Select GENCODE Primary Canonical + 25 transcripts" [ref=f1e620]:
+                - button "ENST00000360938.8" [ref=f1e622] [cursor=pointer]
+                - generic [ref=f1e623]: protein_coding
+                - generic [ref=f1e624]:
+                  - generic [ref=f1e625]: MANE Select
+                  - generic [ref=f1e626]: GENCODE Primary
+                  - generic [ref=f1e627]: Canonical
+                - button "+ 25 transcripts" [ref=f1e629] [cursor=pointer]:
+                  - generic [ref=f1e630]: + 25
+                  - generic [ref=f1e631]: transcripts
+              - cell "synonymous_variant" [ref=f1e632]
+              - cell [ref=f1e637]
+            - row [ref=f1e638]:
+              - cell "rs461155 SNV" [ref=f1e639]:
+                - generic [ref=f1e640]: rs461155
+                - generic [ref=f1e641]: SNV
+              - cell "A" [ref=f1e642]
+              - cell [ref=f1e643]:
+                - button "21:38,819,714" [ref=f1e644] [cursor=pointer]
+              - cell "G" [ref=f1e645]
+              - cell "ETS2 ENSG00000157557.15 forward strand" [ref=f1e646]:
+                - generic [ref=f1e647]:
+                  - generic [ref=f1e648]: ETS2
+                  - button "ENSG00000157557.15" [ref=f1e649] [cursor=pointer]
+                - generic [ref=f1e650]: forward strand
+              - cell "ENST00000360938.8 protein_coding MANE Select GENCODE Primary Canonical + 25 transcripts" [ref=f1e651]:
+                - button "ENST00000360938.8" [ref=f1e653] [cursor=pointer]
+                - generic [ref=f1e654]: protein_coding
+                - generic [ref=f1e655]:
+                  - generic [ref=f1e656]: MANE Select
+                  - generic [ref=f1e657]: GENCODE Primary
+                  - generic [ref=f1e658]: Canonical
+                - button "+ 25 transcripts" [ref=f1e660] [cursor=pointer]:
+                  - generic [ref=f1e661]: + 25
+                  - generic [ref=f1e662]: transcripts
+              - cell "synonymous_variant" [ref=f1e663]
+              - cell [ref=f1e668]
+            - row [ref=f1e669]:
+              - cell "rs116476013 SNV" [ref=f1e670]:
+                - generic [ref=f1e671]: rs116476013
+                - generic [ref=f1e672]: SNV
+              - cell "C" [ref=f1e673]
+              - cell [ref=f1e674]:
+                - button "21:38,821,689" [ref=f1e675] [cursor=pointer]
+              - cell "T" [ref=f1e676]
+              - cell "ETS2 ENSG00000157557.15 forward strand" [ref=f1e677]:
+                - generic [ref=f1e678]:
+                  - generic [ref=f1e679]: ETS2
+                  - button "ENSG00000157557.15" [ref=f1e680] [cursor=pointer]
+                - generic [ref=f1e681]: forward strand
+              - cell "ENST00000360938.8 protein_coding MANE Select GENCODE Primary Canonical + 23 transcripts" [ref=f1e682]:
+                - button "ENST00000360938.8" [ref=f1e684] [cursor=pointer]
+                - generic [ref=f1e685]: protein_coding
+                - generic [ref=f1e686]:
+                  - generic [ref=f1e687]: MANE Select
+                  - generic [ref=f1e688]: GENCODE Primary
+                  - generic [ref=f1e689]: Canonical
+                - button "+ 23 transcripts" [ref=f1e691] [cursor=pointer]:
+                  - generic [ref=f1e692]: + 23
+                  - generic [ref=f1e693]: transcripts
+              - cell "synonymous_variant" [ref=f1e694]
+              - cell [ref=f1e699]
+            - row [ref=f1e700]:
+              - cell "rs7289170 SNV" [ref=f1e701]:
+                - generic [ref=f1e702]: rs7289170
+                - generic [ref=f1e703]: SNV
+              - cell "A" [ref=f1e704]
+              - cell [ref=f1e705]:
+                - button "22:17,181,903" [ref=f1e706] [cursor=pointer]
+              - cell "G" [ref=f1e707]
+              - cell "ADA2 ENSG00000093072.21 reverse strand" [ref=f1e708]:
+                - generic [ref=f1e709]:
+                  - generic [ref=f1e710]: ADA2
+                  - button "ENSG00000093072.21" [ref=f1e711] [cursor=pointer]
+                - generic [ref=f1e712]: reverse strand
+              - cell "ENST00000399837.8 protein_coding MANE Select GENCODE Primary Canonical + 24 transcripts" [ref=f1e713]:
+                - button "ENST00000399837.8" [ref=f1e715] [cursor=pointer]
+                - generic [ref=f1e716]: protein_coding
+                - generic [ref=f1e717]:
+                  - generic [ref=f1e718]: MANE Select
+                  - generic [ref=f1e719]: GENCODE Primary
+                  - generic [ref=f1e720]: Canonical
+                - button "+ 24 transcripts" [ref=f1e722] [cursor=pointer]:
+                  - generic [ref=f1e723]: + 24
+                  - generic [ref=f1e724]: transcripts
+              - cell "synonymous_variant" [ref=f1e725]
+              - cell [ref=f1e730]
+            - row [ref=f1e731]:
+              - cell "rs34000365 SNV" [ref=f1e732]:
+                - generic [ref=f1e733]: rs34000365
+                - generic [ref=f1e734]: SNV
+              - cell "G" [ref=f1e735]
+              - cell [ref=f1e736]:
+                - button "22:19,353,405" [ref=f1e737] [cursor=pointer]
+              - cell "A" [ref=f1e738]
+              - cell "HIRA ENSG00000100084.16 reverse strand" [ref=f1e739]:
+                - generic [ref=f1e740]:
+                  - generic [ref=f1e741]: HIRA
+                  - button "ENSG00000100084.16" [ref=f1e742] [cursor=pointer]
+                - generic [ref=f1e743]: reverse strand
+              - cell "ENST00000263208.5 protein_coding MANE Select GENCODE Primary Canonical + 36 transcripts" [ref=f1e744]:
+                - button "ENST00000263208.5" [ref=f1e746] [cursor=pointer]
+                - generic [ref=f1e747]: protein_coding
+                - generic [ref=f1e748]:
+                  - generic [ref=f1e749]: MANE Select
+                  - generic [ref=f1e750]: GENCODE Primary
+                  - generic [ref=f1e751]: Canonical
+                - button "+ 36 transcripts" [ref=f1e753] [cursor=pointer]:
+                  - generic [ref=f1e754]: + 36
+                  - generic [ref=f1e755]: transcripts
+              - cell "synonymous_variant" [ref=f1e756]
+              - cell [ref=f1e761]
+            - row [ref=f1e762]:
+              - cell "C22orf39 ENSG00000242259.11 reverse strand" [ref=f1e763]:
+                - generic [ref=f1e764]:
+                  - generic [ref=f1e765]: C22orf39
+                  - button "ENSG00000242259.11" [ref=f1e766] [cursor=pointer]
+                - generic [ref=f1e767]: reverse strand
+              - cell "ENST00000509549.5 nonsense_mediated_decay" [ref=f1e768]:
+                - button "ENST00000509549.5" [ref=f1e770] [cursor=pointer]
+                - generic [ref=f1e771]: nonsense_mediated_decay
+              - cell "3_prime_UTR_variant NMD_transcript_variant" [ref=f1e772]:
+                - generic [ref=f1e773]: 3_prime_UTR_variant
+                - generic [ref=f1e777]: NMD_transcript_variant
+              - cell [ref=f1e781]
+            - row [ref=f1e782]:
+              - cell "rs115877869 SNV" [ref=f1e783]:
+                - generic [ref=f1e784]: rs115877869
+                - generic [ref=f1e785]: SNV
+              - cell "G" [ref=f1e786]
+              - cell [ref=f1e787]:
+                - button "22:19,378,003" [ref=f1e788] [cursor=pointer]
+              - cell "C" [ref=f1e789]
+              - cell "HIRA ENSG00000100084.16 reverse strand" [ref=f1e790]:
+                - generic [ref=f1e791]:
+                  - generic [ref=f1e792]: HIRA
+                  - button "ENSG00000100084.16" [ref=f1e793] [cursor=pointer]
+                - generic [ref=f1e794]: reverse strand
+              - cell "ENST00000263208.5 protein_coding MANE Select GENCODE Primary Canonical + 39 transcripts" [ref=f1e795]:
+                - button "ENST00000263208.5" [ref=f1e797] [cursor=pointer]
+                - generic [ref=f1e798]: protein_coding
+                - generic [ref=f1e799]:
+                  - generic [ref=f1e800]: MANE Select
+                  - generic [ref=f1e801]: GENCODE Primary
+                  - generic [ref=f1e802]: Canonical
+                - button "+ 39 transcripts" [ref=f1e804] [cursor=pointer]:
+                  - generic [ref=f1e805]: + 39
+                  - generic [ref=f1e806]: transcripts
+              - cell "synonymous_variant" [ref=f1e807]
+              - cell [ref=f1e812]
+            - row [ref=f1e813]:
+              - cell "C22orf39 ENSG00000242259.11 reverse strand" [ref=f1e814]:
+                - generic [ref=f1e815]:
+                  - generic [ref=f1e816]: C22orf39
+                  - button "ENSG00000242259.11" [ref=f1e817] [cursor=pointer]
+                - generic [ref=f1e818]: reverse strand
+              - cell "ENST00000509549.5 nonsense_mediated_decay + 1 transcripts" [ref=f1e819]:
+                - button "ENST00000509549.5" [ref=f1e821] [cursor=pointer]
+                - generic [ref=f1e822]: nonsense_mediated_decay
+                - button "+ 1 transcripts" [ref=f1e824] [cursor=pointer]:
+                  - generic [ref=f1e825]: + 1
+                  - generic [ref=f1e826]: transcripts
+              - cell "3_prime_UTR_variant NMD_transcript_variant" [ref=f1e827]:
+                - generic [ref=f1e828]: 3_prime_UTR_variant
+                - generic [ref=f1e832]: NMD_transcript_variant
+              - cell [ref=f1e836]
+            - row [ref=f1e837]:
+              - cell "rs61735928 SNV" [ref=f1e838]:
+                - generic [ref=f1e839]: rs61735928
+                - generic [ref=f1e840]: SNV
+              - cell "G" [ref=f1e841]
+              - cell [ref=f1e842]:
+                - button "22:19,383,643" [ref=f1e843] [cursor=pointer]
+              - cell "A" [ref=f1e844]
+              - cell "HIRA ENSG00000100084.16 reverse strand" [ref=f1e845]:
+                - generic [ref=f1e846]:
+                  - generic [ref=f1e847]: HIRA
+                  - button "ENSG00000100084.16" [ref=f1e848] [cursor=pointer]
+                - generic [ref=f1e849]: reverse strand
+              - cell "ENST00000263208.5 protein_coding MANE Select GENCODE Primary Canonical + 39 transcripts" [ref=f1e850]:
+                - button "ENST00000263208.5" [ref=f1e852] [cursor=pointer]
+                - generic [ref=f1e853]: protein_coding
+                - generic [ref=f1e854]:
+                  - generic [ref=f1e855]: MANE Select
+                  - generic [ref=f1e856]: GENCODE Primary
+                  - generic [ref=f1e857]: Canonical
+                - button "+ 39 transcripts" [ref=f1e859] [cursor=pointer]:
+                  - generic [ref=f1e860]: + 39
+                  - generic [ref=f1e861]: transcripts
+              - cell "synonymous_variant" [ref=f1e862]
+              - cell [ref=f1e867]
+            - row [ref=f1e868]:
+              - cell "C22orf39 ENSG00000242259.11 reverse strand" [ref=f1e869]:
+                - generic [ref=f1e870]:
+                  - generic [ref=f1e871]: C22orf39
+                  - button "ENSG00000242259.11" [ref=f1e872] [cursor=pointer]
+                - generic [ref=f1e873]: reverse strand
+              - cell "ENST00000509549.5 nonsense_mediated_decay + 1 transcripts" [ref=f1e874]:
+                - button "ENST00000509549.5" [ref=f1e876] [cursor=pointer]
+                - generic [ref=f1e877]: nonsense_mediated_decay
+                - button "+ 1 transcripts" [ref=f1e879] [cursor=pointer]:
+                  - generic [ref=f1e880]: + 1
+                  - generic [ref=f1e881]: transcripts
+              - cell "3_prime_UTR_variant NMD_transcript_variant" [ref=f1e882]:
+                - generic [ref=f1e883]: 3_prime_UTR_variant
+                - generic [ref=f1e887]: NMD_transcript_variant
+              - cell [ref=f1e891]
+            - row [ref=f1e892]:
+              - cell "rs115157927 SNV" [ref=f1e893]:
+                - generic [ref=f1e894]: rs115157927
+                - generic [ref=f1e895]: SNV
+              - cell "A" [ref=f1e896]
+              - cell [ref=f1e897]:
+                - button "22:19,385,577" [ref=f1e898] [cursor=pointer]
+              - cell "T" [ref=f1e899]
+              - cell "HIRA ENSG00000100084.16 reverse strand" [ref=f1e900]:
+                - generic [ref=f1e901]:
+                  - generic [ref=f1e902]: HIRA
+                  - button "ENSG00000100084.16" [ref=f1e903] [cursor=pointer]
+                - generic [ref=f1e904]: reverse strand
+              - cell "ENST00000263208.5 protein_coding MANE Select GENCODE Primary Canonical + 39 transcripts" [ref=f1e905]:
+                - button "ENST00000263208.5" [ref=f1e907] [cursor=pointer]
+                - generic [ref=f1e908]: protein_coding
+                - generic [ref=f1e909]:
+                  - generic [ref=f1e910]: MANE Select
+                  - generic [ref=f1e911]: GENCODE Primary
+                  - generic [ref=f1e912]: Canonical
+                - button "+ 39 transcripts" [ref=f1e914] [cursor=pointer]:
+                  - generic [ref=f1e915]: + 39
+                  - generic [ref=f1e916]: transcripts
+              - cell "missense_variant" [ref=f1e917]
+              - cell [ref=f1e922]
+            - row [ref=f1e923]:
+              - cell "C22orf39 ENSG00000242259.11 reverse strand" [ref=f1e924]:
+                - generic [ref=f1e925]:
+                  - generic [ref=f1e926]: C22orf39
+                  - button "ENSG00000242259.11" [ref=f1e927] [cursor=pointer]
+                - generic [ref=f1e928]: reverse strand
+              - cell "ENST00000509549.5 nonsense_mediated_decay + 1 transcripts" [ref=f1e929]:
+                - button "ENST00000509549.5" [ref=f1e931] [cursor=pointer]
+                - generic [ref=f1e932]: nonsense_mediated_decay
+                - button "+ 1 transcripts" [ref=f1e934] [cursor=pointer]:
+                  - generic [ref=f1e935]: + 1
+                  - generic [ref=f1e936]: transcripts
+              - cell "3_prime_UTR_variant NMD_transcript_variant" [ref=f1e937]:
+                - generic [ref=f1e938]: 3_prime_UTR_variant
+                - generic [ref=f1e942]: NMD_transcript_variant
+              - cell [ref=f1e946]
+            - row [ref=f1e947]:
+              - cell "rs9618556 SNV" [ref=f1e948]:
+                - generic [ref=f1e949]: rs9618556
+                - generic [ref=f1e950]: SNV
+              - cell "C" [ref=f1e951]
+              - cell [ref=f1e952]:
+                - button "22:19,396,832" [ref=f1e953] [cursor=pointer]
+              - cell "T" [ref=f1e954]
+              - cell "HIRA ENSG00000100084.16 reverse strand" [ref=f1e955]:
+                - generic [ref=f1e956]:
+                  - generic [ref=f1e957]: HIRA
+                  - button "ENSG00000100084.16" [ref=f1e958] [cursor=pointer]
+                - generic [ref=f1e959]: reverse strand
+              - cell "ENST00000263208.5 protein_coding MANE Select GENCODE Primary Canonical + 41 transcripts" [ref=f1e960]:
+                - button "ENST00000263208.5" [ref=f1e962] [cursor=pointer]
+                - generic [ref=f1e963]: protein_coding
+                - generic [ref=f1e964]:
+                  - generic [ref=f1e965]: MANE Select
+                  - generic [ref=f1e966]: GENCODE Primary
+                  - generic [ref=f1e967]: Canonical
+                - button "+ 41 transcripts" [ref=f1e969] [cursor=pointer]:
+                  - generic [ref=f1e970]: + 41
+                  - generic [ref=f1e971]: transcripts
+              - cell "synonymous_variant" [ref=f1e972]
+              - cell [ref=f1e977]
+            - row [ref=f1e978]:
+              - cell "C22orf39 ENSG00000242259.11 reverse strand" [ref=f1e979]:
+                - generic [ref=f1e980]:
+                  - generic [ref=f1e981]: C22orf39
+                  - button "ENSG00000242259.11" [ref=f1e982] [cursor=pointer]
+                - generic [ref=f1e983]: reverse strand
+              - cell "ENST00000509549.5 nonsense_mediated_decay + 1 transcripts" [ref=f1e984]:
+                - button "ENST00000509549.5" [ref=f1e986] [cursor=pointer]
+                - generic [ref=f1e987]: nonsense_mediated_decay
+                - button "+ 1 transcripts" [ref=f1e989] [cursor=pointer]:
+                  - generic [ref=f1e990]: + 1
+                  - generic [ref=f1e991]: transcripts
+              - cell "3_prime_UTR_variant NMD_transcript_variant" [ref=f1e992]:
+                - generic [ref=f1e993]: 3_prime_UTR_variant
+                - generic [ref=f1e997]: NMD_transcript_variant
+              - cell [ref=f1e1001]
+            - row [ref=f1e1002]:
+              - cell "rs114971216 SNV" [ref=f1e1003]:
+                - generic [ref=f1e1004]: rs114971216
+                - generic [ref=f1e1005]: SNV
+              - cell "C" [ref=f1e1006]
+              - cell [ref=f1e1007]:
+                - button "22:19,972,976" [ref=f1e1008] [cursor=pointer]
+              - cell "T" [ref=f1e1009]
+              - cell "ARVCF ENSG00000099889.16 reverse strand" [ref=f1e1010]:
+                - generic [ref=f1e1011]:
+                  - generic [ref=f1e1012]: ARVCF
+                  - button "ENSG00000099889.16" [ref=f1e1013] [cursor=pointer]
+                - generic [ref=f1e1014]: reverse strand
+              - cell "ENST00000263207.8 protein_coding MANE Select GENCODE Primary Canonical + 25 transcripts" [ref=f1e1015]:
+                - button "ENST00000263207.8" [ref=f1e1017] [cursor=pointer]
+                - generic [ref=f1e1018]: protein_coding
+                - generic [ref=f1e1019]:
+                  - generic [ref=f1e1020]: MANE Select
+                  - generic [ref=f1e1021]: GENCODE Primary
+                  - generic [ref=f1e1022]: Canonical
+                - button "+ 25 transcripts" [ref=f1e1024] [cursor=pointer]:
+                  - generic [ref=f1e1025]: + 25
+                  - generic [ref=f1e1026]: transcripts
+              - cell "synonymous_variant" [ref=f1e1027]
+              - cell [ref=f1e1032]
+            - row [ref=f1e1033]:
+              - cell "COMT ENSG00000093010.17 forward strand" [ref=f1e1034]:
+                - generic [ref=f1e1035]:
+                  - generic [ref=f1e1036]: COMT
+                  - button "ENSG00000093010.17" [ref=f1e1037] [cursor=pointer]
+                - generic [ref=f1e1038]: forward strand
+              - cell "ENST00000361682.11 protein_coding MANE Select GENCODE Primary Canonical + 32 transcripts" [ref=f1e1039]:
+                - button "ENST00000361682.11" [ref=f1e1041] [cursor=pointer]
+                - generic [ref=f1e1042]: protein_coding
+                - generic [ref=f1e1043]:
+                  - generic [ref=f1e1044]: MANE Select
+                  - generic [ref=f1e1045]: GENCODE Primary
+                  - generic [ref=f1e1046]: Canonical
+                - button "+ 32 transcripts" [ref=f1e1048] [cursor=pointer]:
+                  - generic [ref=f1e1049]: + 32
+                  - generic [ref=f1e1050]: transcripts
+              - cell "downstream_gene_variant" [ref=f1e1051]
+              - cell [ref=f1e1056]
+            - row [ref=f1e1057]:
+              - cell "rs115736959 SNV" [ref=f1e1058]:
+                - generic [ref=f1e1059]: rs115736959
+                - generic [ref=f1e1060]: SNV
+              - cell "G" [ref=f1e1061]
+              - cell [ref=f1e1062]:
+                - button "22:19,973,143" [ref=f1e1063] [cursor=pointer]
+              - cell "A" [ref=f1e1064]
+              - cell "ARVCF ENSG00000099889.16 reverse strand" [ref=f1e1065]:
+                - generic [ref=f1e1066]:
+                  - generic [ref=f1e1067]: ARVCF
+                  - button "ENSG00000099889.16" [ref=f1e1068] [cursor=pointer]
+                - generic [ref=f1e1069]: reverse strand
+              - cell "ENST00000263207.8 protein_coding MANE Select GENCODE Primary Canonical + 25 transcripts" [ref=f1e1070]:
+                - button "ENST00000263207.8" [ref=f1e1072] [cursor=pointer]
+                - generic [ref=f1e1073]: protein_coding
+                - generic [ref=f1e1074]:
+                  - generic [ref=f1e1075]: MANE Select
+                  - generic [ref=f1e1076]: GENCODE Primary
+                  - generic [ref=f1e1077]: Canonical
+                - button "+ 25 transcripts" [ref=f1e1079] [cursor=pointer]:
+                  - generic [ref=f1e1080]: + 25
+                  - generic [ref=f1e1081]: transcripts
+              - cell "missense_variant" [ref=f1e1082]
+              - cell [ref=f1e1087]
+            - row [ref=f1e1088]:
+              - cell "COMT ENSG00000093010.17 forward strand" [ref=f1e1089]:
+                - generic [ref=f1e1090]:
+                  - generic [ref=f1e1091]: COMT
+                  - button "ENSG00000093010.17" [ref=f1e1092] [cursor=pointer]
+                - generic [ref=f1e1093]: forward strand
+              - cell "ENST00000361682.11 protein_coding MANE Select GENCODE Primary Canonical + 32 transcripts" [ref=f1e1094]:
+                - button "ENST00000361682.11" [ref=f1e1096] [cursor=pointer]
+                - generic [ref=f1e1097]: protein_coding
+                - generic [ref=f1e1098]:
+                  - generic [ref=f1e1099]: MANE Select
+                  - generic [ref=f1e1100]: GENCODE Primary
+                  - generic [ref=f1e1101]: Canonical
+                - button "+ 32 transcripts" [ref=f1e1103] [cursor=pointer]:
+                  - generic [ref=f1e1104]: + 32
+                  - generic [ref=f1e1105]: transcripts
+              - cell "downstream_gene_variant" [ref=f1e1106]
+              - cell [ref=f1e1111]
+            - row [ref=f1e1112]:
+              - cell "rs116398106 SNV" [ref=f1e1113]:
+                - generic [ref=f1e1114]: rs116398106
+                - generic [ref=f1e1115]: SNV
+              - cell "G" [ref=f1e1116]
+              - cell [ref=f1e1117]:
+                - button "22:19,981,410" [ref=f1e1118] [cursor=pointer]
+              - cell "A" [ref=f1e1119]
+              - cell "ARVCF ENSG00000099889.16 reverse strand" [ref=f1e1120]:
+                - generic [ref=f1e1121]:
+                  - generic [ref=f1e1122]: ARVCF
+                  - button "ENSG00000099889.16" [ref=f1e1123] [cursor=pointer]
+                - generic [ref=f1e1124]: reverse strand
+              - cell "ENST00000263207.8 protein_coding MANE Select GENCODE Primary Canonical + 29 transcripts" [ref=f1e1125]:
+                - button "ENST00000263207.8" [ref=f1e1127] [cursor=pointer]
+                - generic [ref=f1e1128]: protein_coding
+                - generic [ref=f1e1129]:
+                  - generic [ref=f1e1130]: MANE Select
+                  - generic [ref=f1e1131]: GENCODE Primary
+                  - generic [ref=f1e1132]: Canonical
+                - button "+ 29 transcripts" [ref=f1e1134] [cursor=pointer]:
+                  - generic [ref=f1e1135]: + 29
+                  - generic [ref=f1e1136]: transcripts
+              - cell "missense_variant" [ref=f1e1137]
+              - cell [ref=f1e1142]
+            - row [ref=f1e1143]:
+              - cell "rs61739341 SNV" [ref=f1e1144]:
+                - generic [ref=f1e1145]: rs61739341
+                - generic [ref=f1e1146]: SNV
+              - cell "G" [ref=f1e1147]
+              - cell [ref=f1e1148]:
+                - button "22:21,643,930" [ref=f1e1149] [cursor=pointer]
+              - cell "A" [ref=f1e1150]
+              - cell "SDF2L1 ENSG00000128228.7 forward strand" [ref=f1e1151]:
+                - generic [ref=f1e1152]:
+                  - generic [ref=f1e1153]: SDF2L1
+                  - button "ENSG00000128228.7" [ref=f1e1154] [cursor=pointer]
+                - generic [ref=f1e1155]: forward strand
+              - cell "ENST00000248958.5 protein_coding MANE Select GENCODE Primary Canonical + 5 transcripts" [ref=f1e1156]:
+                - button "ENST00000248958.5" [ref=f1e1158] [cursor=pointer]
+                - generic [ref=f1e1159]: protein_coding
+                - generic [ref=f1e1160]:
+                  - generic [ref=f1e1161]: MANE Select
+                  - generic [ref=f1e1162]: GENCODE Primary
+                  - generic [ref=f1e1163]: Canonical
+                - button "+ 5 transcripts" [ref=f1e1165] [cursor=pointer]:
+                  - generic [ref=f1e1166]: + 5
+                  - generic [ref=f1e1167]: transcripts
+              - cell "missense_variant" [ref=f1e1168]
+              - cell [ref=f1e1173]
+            - row [ref=f1e1174]:
+              - cell "rs115446312 SNV" [ref=f1e1175]:
+                - generic [ref=f1e1176]: rs115446312
+                - generic [ref=f1e1177]: SNV
+              - cell "G" [ref=f1e1178]
+              - cell [ref=f1e1179]:
+                - button "22:21,962,760" [ref=f1e1180] [cursor=pointer]
+              - cell "A" [ref=f1e1181]
+              - cell "TOP3B ENSG00000100038.22 reverse strand" [ref=f1e1182]:
+                - generic [ref=f1e1183]:
+                  - generic [ref=f1e1184]: TOP3B
+                  - button "ENSG00000100038.22" [ref=f1e1185] [cursor=pointer]
+                - generic [ref=f1e1186]: reverse strand
+              - cell "ENST00000357179.10 protein_coding MANE Select GENCODE Primary Canonical + 41 transcripts" [ref=f1e1187]:
+                - button "ENST00000357179.10" [ref=f1e1189] [cursor=pointer]
+                - generic [ref=f1e1190]: protein_coding
+                - generic [ref=f1e1191]:
+                  - generic [ref=f1e1192]: MANE Select
+                  - generic [ref=f1e1193]: GENCODE Primary
+                  - generic [ref=f1e1194]: Canonical
+                - button "+ 41 transcripts" [ref=f1e1196] [cursor=pointer]:
+                  - generic [ref=f1e1197]: + 41
+                  - generic [ref=f1e1198]: transcripts
+              - cell "synonymous_variant" [ref=f1e1199]
+              - cell [ref=f1e1204]
+            - row [ref=f1e1205]:
+              - cell "rs116048331 SNV" [ref=f1e1206]:
+                - generic [ref=f1e1207]: rs116048331
+                - generic [ref=f1e1208]: SNV
+              - cell "C" [ref=f1e1209]
+              - cell [ref=f1e1210]:
+                - button "22:21,970,233" [ref=f1e1211] [cursor=pointer]
+              - cell "T" [ref=f1e1212]
+              - cell "TOP3B ENSG00000100038.22 reverse strand" [ref=f1e1213]:
+                - generic [ref=f1e1214]:
+                  - generic [ref=f1e1215]: TOP3B
+                  - button "ENSG00000100038.22" [ref=f1e1216] [cursor=pointer]
+                - generic [ref=f1e1217]: reverse strand
+              - cell "ENST00000357179.10 protein_coding MANE Select GENCODE Primary Canonical + 50 transcripts" [ref=f1e1218]:
+                - button "ENST00000357179.10" [ref=f1e1220] [cursor=pointer]
+                - generic [ref=f1e1221]: protein_coding
+                - generic [ref=f1e1222]:
+                  - generic [ref=f1e1223]: MANE Select
+                  - generic [ref=f1e1224]: GENCODE Primary
+                  - generic [ref=f1e1225]: Canonical
+                - button "+ 50 transcripts" [ref=f1e1227] [cursor=pointer]:
+                  - generic [ref=f1e1228]: + 50
+                  - generic [ref=f1e1229]: transcripts
+              - cell "synonymous_variant" [ref=f1e1230]
+              - cell [ref=f1e1235]
+            - row [ref=f1e1236]:
+              - cell "rs115006916 SNV" [ref=f1e1237]:
+                - generic [ref=f1e1238]: rs115006916
+                - generic [ref=f1e1239]: SNV
+              - cell "A" [ref=f1e1240]
+              - cell [ref=f1e1241]:
+                - button "22:23,160,895" [ref=f1e1242] [cursor=pointer]
+              - cell "T" [ref=f1e1243]
+              - cell "RAB36 ENSG00000100228.16 forward strand" [ref=f1e1244]:
+                - generic [ref=f1e1245]:
+                  - generic [ref=f1e1246]: RAB36
+                  - button "ENSG00000100228.16" [ref=f1e1247] [cursor=pointer]
+                - generic [ref=f1e1248]: forward strand
+              - cell "ENST00000263116.8 protein_coding MANE Select GENCODE Primary Canonical + 8 transcripts" [ref=f1e1249]:
+                - button "ENST00000263116.8" [ref=f1e1251] [cursor=pointer]
+                - generic [ref=f1e1252]: protein_coding
+                - generic [ref=f1e1253]:
+                  - generic [ref=f1e1254]: MANE Select
+                  - generic [ref=f1e1255]: GENCODE Primary
+                  - generic [ref=f1e1256]: Canonical
+                - button "+ 8 transcripts" [ref=f1e1258] [cursor=pointer]:
+                  - generic [ref=f1e1259]: + 8
+                  - generic [ref=f1e1260]: transcripts
+              - cell "synonymous_variant" [ref=f1e1261]
+              - cell [ref=f1e1266]
+            - row [ref=f1e1267]:
+              - cell "rs115131208 SNV" [ref=f1e1268]:
+                - generic [ref=f1e1269]: rs115131208
+                - generic [ref=f1e1270]: SNV
+              - cell "C" [ref=f1e1271]
+              - cell [ref=f1e1272]:
+                - button "22:24,187,416" [ref=f1e1273] [cursor=pointer]
+              - cell "T" [ref=f1e1274]
+              - cell "SUSD2 ENSG00000099994.13 forward strand" [ref=f1e1275]:
+                - generic [ref=f1e1276]:
+                  - generic [ref=f1e1277]: SUSD2
+                  - button "ENSG00000099994.13" [ref=f1e1278] [cursor=pointer]
+                - generic [ref=f1e1279]: forward strand
+              - cell "ENST00000358321.4 protein_coding MANE Select GENCODE Primary Canonical + 12 transcripts" [ref=f1e1280]:
+                - button "ENST00000358321.4" [ref=f1e1282] [cursor=pointer]
+                - generic [ref=f1e1283]: protein_coding
+                - generic [ref=f1e1284]:
+                  - generic [ref=f1e1285]: MANE Select
+                  - generic [ref=f1e1286]: GENCODE Primary
+                  - generic [ref=f1e1287]: Canonical
+                - button "+ 12 transcripts" [ref=f1e1289] [cursor=pointer]:
+                  - generic [ref=f1e1290]: + 12
+                  - generic [ref=f1e1291]: transcripts
+              - cell "synonymous_variant" [ref=f1e1292]
+              - cell [ref=f1e1297]
+            - row [ref=f1e1298]:
+              - cell "rs17885497 SNV" [ref=f1e1299]:
+                - generic [ref=f1e1300]: rs17885497
+                - generic [ref=f1e1301]: SNV
+              - cell "T" [ref=f1e1302]
+              - cell [ref=f1e1303]:
+                - button "22:28,742,305" [ref=f1e1304] [cursor=pointer]
+              - cell "C" [ref=f1e1305]
+              - cell "HSCB ENSG00000100209.13 forward strand" [ref=f1e1306]:
+                - generic [ref=f1e1307]:
+                  - generic [ref=f1e1308]: HSCB
+                  - button "ENSG00000100209.13" [ref=f1e1309] [cursor=pointer]
+                - generic [ref=f1e1310]: forward strand
+              - cell "ENST00000216027.8 protein_coding MANE Select GENCODE Primary Canonical + 29 transcripts" [ref=f1e1311]:
+                - button "ENST00000216027.8" [ref=f1e1313] [cursor=pointer]
+                - generic [ref=f1e1314]: protein_coding
+                - generic [ref=f1e1315]:
+                  - generic [ref=f1e1316]: MANE Select
+                  - generic [ref=f1e1317]: GENCODE Primary
+                  - generic [ref=f1e1318]: Canonical
+                - button "+ 29 transcripts" [ref=f1e1320] [cursor=pointer]:
+                  - generic [ref=f1e1321]: + 29
+                  - generic [ref=f1e1322]: transcripts
+              - cell "synonymous_variant" [ref=f1e1323]
+              - cell [ref=f1e1328]
+            - row [ref=f1e1329]:
+              - cell "CHEK2 ENSG00000183765.26 reverse strand" [ref=f1e1330]:
+                - generic [ref=f1e1331]:
+                  - generic [ref=f1e1332]: CHEK2
+                  - button "ENSG00000183765.26" [ref=f1e1333] [cursor=pointer]
+                - generic [ref=f1e1334]: reverse strand
+              - cell "ENST00000404276.6 protein_coding MANE Select GENCODE Primary Canonical + 55 transcripts" [ref=f1e1335]:
+                - button "ENST00000404276.6" [ref=f1e1337] [cursor=pointer]
+                - generic [ref=f1e1338]: protein_coding
+                - generic [ref=f1e1339]:
+                  - generic [ref=f1e1340]: MANE Select
+                  - generic [ref=f1e1341]: GENCODE Primary
+                  - generic [ref=f1e1342]: Canonical
+                - button "+ 55 transcripts" [ref=f1e1344] [cursor=pointer]:
+                  - generic [ref=f1e1345]: + 55
+                  - generic [ref=f1e1346]: transcripts
+              - cell "upstream_gene_variant" [ref=f1e1347]
+              - cell [ref=f1e1352]
+            - row [ref=f1e1353]:
+              - cell "rs17884212 SNV" [ref=f1e1354]:
+                - generic [ref=f1e1355]: rs17884212
+                - generic [ref=f1e1356]: SNV
+              - cell "A" [ref=f1e1357]
+              - cell [ref=f1e1358]:
+                - button "22:28,745,929" [ref=f1e1359] [cursor=pointer]
+              - cell "G" [ref=f1e1360]
+              - cell "HSCB ENSG00000100209.13 forward strand" [ref=f1e1361]:
+                - generic [ref=f1e1362]:
+                  - generic [ref=f1e1363]: HSCB
+                  - button "ENSG00000100209.13" [ref=f1e1364] [cursor=pointer]
+                - generic [ref=f1e1365]: forward strand
+              - cell "ENST00000216027.8 protein_coding MANE Select GENCODE Primary Canonical + 29 transcripts" [ref=f1e1366]:
+                - button "ENST00000216027.8" [ref=f1e1368] [cursor=pointer]
+                - generic [ref=f1e1369]: protein_coding
+                - generic [ref=f1e1370]:
+                  - generic [ref=f1e1371]: MANE Select
+                  - generic [ref=f1e1372]: GENCODE Primary
+                  - generic [ref=f1e1373]: Canonical
+                - button "+ 29 transcripts" [ref=f1e1375] [cursor=pointer]:
+                  - generic [ref=f1e1376]: + 29
+                  - generic [ref=f1e1377]: transcripts
+              - cell "missense_variant" [ref=f1e1378]
+              - cell [ref=f1e1383]
+            - row [ref=f1e1384]:
+              - cell "CHEK2 ENSG00000183765.26 reverse strand" [ref=f1e1385]:
+                - generic [ref=f1e1386]:
+                  - generic [ref=f1e1387]: CHEK2
+                  - button "ENSG00000183765.26" [ref=f1e1388] [cursor=pointer]
+                - generic [ref=f1e1389]: reverse strand
+              - cell "ENST00000404276.6 protein_coding MANE Select GENCODE Primary Canonical + 55 transcripts" [ref=f1e1390]:
+                - button "ENST00000404276.6" [ref=f1e1392] [cursor=pointer]
+                - generic [ref=f1e1393]: protein_coding
+                - generic [ref=f1e1394]:
+                  - generic [ref=f1e1395]: MANE Select
+                  - generic [ref=f1e1396]: GENCODE Primary
+                  - generic [ref=f1e1397]: Canonical
+                - button "+ 55 transcripts" [ref=f1e1399] [cursor=pointer]:
+                  - generic [ref=f1e1400]: + 55
+                  - generic [ref=f1e1401]: transcripts
+              - cell "upstream_gene_variant" [ref=f1e1402]
+              - cell [ref=f1e1407]
+            - row [ref=f1e1408]:
+              - cell "rs5753130 SNV" [ref=f1e1409]:
+                - generic [ref=f1e1410]: rs5753130
+                - generic [ref=f1e1411]: SNV
+              - cell "T" [ref=f1e1412]
+              - cell [ref=f1e1413]:
+                - button "22:30,427,209" [ref=f1e1414] [cursor=pointer]
+              - cell "C" [ref=f1e1415]
+              - cell "MTFP1 ENSG00000242114.8 forward strand" [ref=f1e1416]:
+                - generic [ref=f1e1417]:
+                  - generic [ref=f1e1418]: MTFP1
+                  - button "ENSG00000242114.8" [ref=f1e1419] [cursor=pointer]
+                - generic [ref=f1e1420]: forward strand
+              - cell "ENST00000266263.10 protein_coding MANE Select GENCODE Primary Canonical + 18 transcripts" [ref=f1e1421]:
+                - button "ENST00000266263.10" [ref=f1e1423] [cursor=pointer]
+                - generic [ref=f1e1424]: protein_coding
+                - generic [ref=f1e1425]:
+                  - generic [ref=f1e1426]: MANE Select
+                  - generic [ref=f1e1427]: GENCODE Primary
+                  - generic [ref=f1e1428]: Canonical
+                - button "+ 18 transcripts" [ref=f1e1430] [cursor=pointer]:
+                  - generic [ref=f1e1431]: + 18
+                  - generic [ref=f1e1432]: transcripts
+              - cell "synonymous_variant" [ref=f1e1433]
+              - cell [ref=f1e1438]
+            - row [ref=f1e1439]:
+              - cell "SEC14L2 ENSG00000100003.18 forward strand" [ref=f1e1440]:
+                - generic [ref=f1e1441]:
+                  - generic [ref=f1e1442]: SEC14L2
+                  - button "ENSG00000100003.18" [ref=f1e1443] [cursor=pointer]
+                - generic [ref=f1e1444]: forward strand
+              - cell "ENST00000615189.5 protein_coding MANE Select GENCODE Primary Canonical + 4 transcripts" [ref=f1e1445]:
+                - button "ENST00000615189.5" [ref=f1e1447] [cursor=pointer]
+                - generic [ref=f1e1448]: protein_coding
+                - generic [ref=f1e1449]:
+                  - generic [ref=f1e1450]: MANE Select
+                  - generic [ref=f1e1451]: GENCODE Primary
+                  - generic [ref=f1e1452]: Canonical
+                - button "+ 4 transcripts" [ref=f1e1454] [cursor=pointer]:
+                  - generic [ref=f1e1455]: + 4
+                  - generic [ref=f1e1456]: transcripts
+              - cell "downstream_gene_variant" [ref=f1e1457]
+              - cell [ref=f1e1462]
+            - row [ref=f1e1463]:
+              - cell "ENSG00000249590.7 forward strand" [ref=f1e1464]:
+                - button "ENSG00000249590.7" [ref=f1e1466] [cursor=pointer]
+                - generic [ref=f1e1467]: forward strand
+              - cell "ENST00000439838.5 protein_coding GENCODE Primary Canonical + 2 transcripts" [ref=f1e1468]:
+                - button "ENST00000439838.5" [ref=f1e1470] [cursor=pointer]
+                - generic [ref=f1e1471]: protein_coding
+                - generic [ref=f1e1472]:
+                  - generic [ref=f1e1473]: GENCODE Primary
+                  - generic [ref=f1e1474]: Canonical
+                - button "+ 2 transcripts" [ref=f1e1476] [cursor=pointer]:
+                  - generic [ref=f1e1477]: + 2
+                  - generic [ref=f1e1478]: transcripts
+              - cell "synonymous_variant" [ref=f1e1479]
+              - cell [ref=f1e1484]
+            - row [ref=f1e1485]:
+              - cell "rs5749104 SNV" [ref=f1e1486]:
+                - generic [ref=f1e1487]: rs5749104
+                - generic [ref=f1e1488]: SNV
+              - cell "A" [ref=f1e1489]
+              - cell [ref=f1e1490]:
+                - button "22:30,461,461" [ref=f1e1491] [cursor=pointer]
+              - cell "G" [ref=f1e1492]
+              - cell "SEC14L3 ENSG00000100012.14 reverse strand" [ref=f1e1493]:
+                - generic [ref=f1e1494]:
+                  - generic [ref=f1e1495]: SEC14L3
+                  - button "ENSG00000100012.14" [ref=f1e1496] [cursor=pointer]
+                - generic [ref=f1e1497]: reverse strand
+              - cell "ENST00000215812.9 protein_coding MANE Select GENCODE Primary Canonical + 8 transcripts" [ref=f1e1498]:
+                - button "ENST00000215812.9" [ref=f1e1500] [cursor=pointer]
+                - generic [ref=f1e1501]: protein_coding
+                - generic [ref=f1e1502]:
+                  - generic [ref=f1e1503]: MANE Select
+                  - generic [ref=f1e1504]: GENCODE Primary
+                  - generic [ref=f1e1505]: Canonical
+                - button "+ 8 transcripts" [ref=f1e1507] [cursor=pointer]:
+                  - generic [ref=f1e1508]: + 8
+                  - generic [ref=f1e1509]: transcripts
+              - cell "synonymous_variant" [ref=f1e1510]
+              - cell [ref=f1e1515]
+            - row [ref=f1e1516]:
+              - cell "rs115812777 SNV" [ref=f1e1517]:
+                - generic [ref=f1e1518]: rs115812777
+                - generic [ref=f1e1519]: SNV
+              - cell "C" [ref=f1e1520]
+              - cell [ref=f1e1521]:
+                - button "22:30,468,542" [ref=f1e1522] [cursor=pointer]
+              - cell "T" [ref=f1e1523]
+              - cell "SEC14L3 ENSG00000100012.14 reverse strand" [ref=f1e1524]:
+                - generic [ref=f1e1525]:
+                  - generic [ref=f1e1526]: SEC14L3
+                  - button "ENSG00000100012.14" [ref=f1e1527] [cursor=pointer]
+                - generic [ref=f1e1528]: reverse strand
+              - cell "ENST00000215812.9 protein_coding MANE Select GENCODE Primary Canonical + 8 transcripts" [ref=f1e1529]:
+                - button "ENST00000215812.9" [ref=f1e1531] [cursor=pointer]
+                - generic [ref=f1e1532]: protein_coding
+                - generic [ref=f1e1533]:
+                  - generic [ref=f1e1534]: MANE Select
+                  - generic [ref=f1e1535]: GENCODE Primary
+                  - generic [ref=f1e1536]: Canonical
+                - button "+ 8 transcripts" [ref=f1e1538] [cursor=pointer]:
+                  - generic [ref=f1e1539]: + 8
+                  - generic [ref=f1e1540]: transcripts
+              - cell "missense_variant" [ref=f1e1541]
+              - cell [ref=f1e1546]
+            - row [ref=f1e1547]:
+              - cell "rs116155456 SNV" [ref=f1e1548]:
+                - generic [ref=f1e1549]: rs116155456
+                - generic [ref=f1e1550]: SNV
+              - cell "G" [ref=f1e1551]
+              - cell [ref=f1e1552]:
+                - button "22:30,470,519" [ref=f1e1553] [cursor=pointer]
+              - cell "A" [ref=f1e1554]
+              - cell "SEC14L3 ENSG00000100012.14 reverse strand" [ref=f1e1555]:
+                - generic [ref=f1e1556]:
+                  - generic [ref=f1e1557]: SEC14L3
+                  - button "ENSG00000100012.14" [ref=f1e1558] [cursor=pointer]
+                - generic [ref=f1e1559]: reverse strand
+              - cell "ENST00000215812.9 protein_coding MANE Select GENCODE Primary Canonical + 8 transcripts" [ref=f1e1560]:
+                - button "ENST00000215812.9" [ref=f1e1562] [cursor=pointer]
+                - generic [ref=f1e1563]: protein_coding
+                - generic [ref=f1e1564]:
+                  - generic [ref=f1e1565]: MANE Select
+                  - generic [ref=f1e1566]: GENCODE Primary
+                  - generic [ref=f1e1567]: Canonical
+                - button "+ 8 transcripts" [ref=f1e1569] [cursor=pointer]:
+                  - generic [ref=f1e1570]: + 8
+                  - generic [ref=f1e1571]: transcripts
+              - cell "missense_variant" [ref=f1e1572]
+              - cell [ref=f1e1577]
+            - row [ref=f1e1578]:
+              - cell "rs112070427 SNV" [ref=f1e1579]:
+                - generic [ref=f1e1580]: rs112070427
+                - generic [ref=f1e1581]: SNV
+              - cell "G" [ref=f1e1582]
+              - cell [ref=f1e1583]:
+                - button "22:30,555,895" [ref=f1e1584] [cursor=pointer]
+              - cell "A" [ref=f1e1585]
+              - cell "GAL3ST1 ENSG00000128242.15 reverse strand" [ref=f1e1586]:
+                - generic [ref=f1e1587]:
+                  - generic [ref=f1e1588]: GAL3ST1
+                  - button "ENSG00000128242.15" [ref=f1e1589] [cursor=pointer]
+                - generic [ref=f1e1590]: reverse strand
+              - cell "ENST00000406361.6 protein_coding MANE Select GENCODE Primary Canonical + 49 transcripts" [ref=f1e1591]:
+                - button "ENST00000406361.6" [ref=f1e1593] [cursor=pointer]
+                - generic [ref=f1e1594]: protein_coding
+                - generic [ref=f1e1595]:
+                  - generic [ref=f1e1596]: MANE Select
+                  - generic [ref=f1e1597]: GENCODE Primary
+                  - generic [ref=f1e1598]: Canonical
+                - button "+ 49 transcripts" [ref=f1e1600] [cursor=pointer]:
+                  - generic [ref=f1e1601]: + 49
+                  - generic [ref=f1e1602]: transcripts
+              - cell "synonymous_variant" [ref=f1e1603]
+              - cell [ref=f1e1608]
+            - row [ref=f1e1609]:
+              - cell "rs2267161 SNV" [ref=f1e1610]:
+                - generic [ref=f1e1611]: rs2267161
+                - generic [ref=f1e1612]: SNV
+              - cell "C" [ref=f1e1613]
+              - cell [ref=f1e1614]:
+                - button "22:30,557,308" [ref=f1e1615] [cursor=pointer]
+              - cell "T" [ref=f1e1616]
+              - cell "GAL3ST1 ENSG00000128242.15 reverse strand" [ref=f1e1617]:
+                - generic [ref=f1e1618]:
+                  - generic [ref=f1e1619]: GAL3ST1
+                  - button "ENSG00000128242.15" [ref=f1e1620] [cursor=pointer]
+                - generic [ref=f1e1621]: reverse strand
+              - cell "ENST00000406361.6 protein_coding MANE Select GENCODE Primary Canonical + 49 transcripts" [ref=f1e1622]:
+                - button "ENST00000406361.6" [ref=f1e1624] [cursor=pointer]
+                - generic [ref=f1e1625]: protein_coding
+                - generic [ref=f1e1626]:
+                  - generic [ref=f1e1627]: MANE Select
+                  - generic [ref=f1e1628]: GENCODE Primary
+                  - generic [ref=f1e1629]: Canonical
+                - button "+ 49 transcripts" [ref=f1e1631] [cursor=pointer]:
+                  - generic [ref=f1e1632]: + 49
+                  - generic [ref=f1e1633]: transcripts
+              - cell "missense_variant" [ref=f1e1634]
+              - cell [ref=f1e1639]
+            - row [ref=f1e1640]:
+              - cell "rs113930388 SNV" [ref=f1e1641]:
+                - generic [ref=f1e1642]: rs113930388
+                - generic [ref=f1e1643]: SNV
+              - cell "C" [ref=f1e1644]
+              - cell [ref=f1e1645]:
+                - button "22:31,089,937" [ref=f1e1646] [cursor=pointer]
+              - cell "T" [ref=f1e1647]
+              - cell "SMTN ENSG00000183963.21 forward strand" [ref=f1e1648]:
+                - generic [ref=f1e1649]:
+                  - generic [ref=f1e1650]: SMTN
+                  - button "ENSG00000183963.21" [ref=f1e1651] [cursor=pointer]
+                - generic [ref=f1e1652]: forward strand
+              - cell "ENST00000333137.12 protein_coding MANE Select GENCODE Primary Canonical + 71 transcripts" [ref=f1e1653]:
+                - button "ENST00000333137.12" [ref=f1e1655] [cursor=pointer]
+                - generic [ref=f1e1656]: protein_coding
+                - generic [ref=f1e1657]:
+                  - generic [ref=f1e1658]: MANE Select
+                  - generic [ref=f1e1659]: GENCODE Primary
+                  - generic [ref=f1e1660]: Canonical
+                - button "+ 71 transcripts" [ref=f1e1662] [cursor=pointer]:
+                  - generic [ref=f1e1663]: + 71
+                  - generic [ref=f1e1664]: transcripts
+              - cell "missense_variant" [ref=f1e1665]
+              - cell [ref=f1e1670]
+            - row [ref=f1e1671]:
+              - cell "rs11913728 SNV" [ref=f1e1672]:
+                - generic [ref=f1e1673]: rs11913728
+                - generic [ref=f1e1674]: SNV
+              - cell "C" [ref=f1e1675]
+              - cell [ref=f1e1676]:
+                - button "22:31,091,696" [ref=f1e1677] [cursor=pointer]
+              - cell "T" [ref=f1e1678]
+              - cell "SMTN ENSG00000183963.21 forward strand" [ref=f1e1679]:
+                - generic [ref=f1e1680]:
+                  - generic [ref=f1e1681]: SMTN
+                  - button "ENSG00000183963.21" [ref=f1e1682] [cursor=pointer]
+                - generic [ref=f1e1683]: forward strand
+              - cell "ENST00000333137.12 protein_coding MANE Select GENCODE Primary Canonical + 72 transcripts" [ref=f1e1684]:
+                - button "ENST00000333137.12" [ref=f1e1686] [cursor=pointer]
+                - generic [ref=f1e1687]: protein_coding
+                - generic [ref=f1e1688]:
+                  - generic [ref=f1e1689]: MANE Select
+                  - generic [ref=f1e1690]: GENCODE Primary
+                  - generic [ref=f1e1691]: Canonical
+                - button "+ 72 transcripts" [ref=f1e1693] [cursor=pointer]:
+                  - generic [ref=f1e1694]: + 72
+                  - generic [ref=f1e1695]: transcripts
+              - cell "missense_variant" [ref=f1e1696]
+              - cell [ref=f1e1701]
+            - row [ref=f1e1702]:
+              - cell "rs116641021 SNV" [ref=f1e1703]:
+                - generic [ref=f1e1704]: rs116641021
+                - generic [ref=f1e1705]: SNV
+              - cell "C" [ref=f1e1706]
+              - cell [ref=f1e1707]:
+                - button "22:31,096,797" [ref=f1e1708] [cursor=pointer]
+              - cell "T" [ref=f1e1709]
+              - cell "SMTN ENSG00000183963.21 forward strand" [ref=f1e1710]:
+                - generic [ref=f1e1711]:
+                  - generic [ref=f1e1712]: SMTN
+                  - button "ENSG00000183963.21" [ref=f1e1713] [cursor=pointer]
+                - generic [ref=f1e1714]: forward strand
+              - cell "ENST00000333137.12 protein_coding MANE Select GENCODE Primary Canonical + 63 transcripts" [ref=f1e1715]:
+                - button "ENST00000333137.12" [ref=f1e1717] [cursor=pointer]
+                - generic [ref=f1e1718]: protein_coding
+                - generic [ref=f1e1719]:
+                  - generic [ref=f1e1720]: MANE Select
+                  - generic [ref=f1e1721]: GENCODE Primary
+                  - generic [ref=f1e1722]: Canonical
+                - button "+ 63 transcripts" [ref=f1e1724] [cursor=pointer]:
+                  - generic [ref=f1e1725]: + 63
+                  - generic [ref=f1e1726]: transcripts
+              - cell "synonymous_variant" [ref=f1e1727]
+              - cell [ref=f1e1732]
+            - row [ref=f1e1733]:
+              - cell "rs2228619 SNV" [ref=f1e1734]:
+                - generic [ref=f1e1735]: rs2228619
+                - generic [ref=f1e1736]: SNV
+              - cell "C" [ref=f1e1737]
+              - cell [ref=f1e1738]:
+                - button "22:31,267,856" [ref=f1e1739] [cursor=pointer]
+              - cell "G" [ref=f1e1740]
+              - cell "LIMK2 ENSG00000182541.20 forward strand" [ref=f1e1741]:
+                - generic [ref=f1e1742]:
+                  - generic [ref=f1e1743]: LIMK2
+                  - button "ENSG00000182541.20" [ref=f1e1744] [cursor=pointer]
+                - generic [ref=f1e1745]: forward strand
+              - cell "ENST00000331728.9 protein_coding MANE Select GENCODE Primary Canonical + 35 transcripts" [ref=f1e1746]:
+                - button "ENST00000331728.9" [ref=f1e1748] [cursor=pointer]
+                - generic [ref=f1e1749]: protein_coding
+                - generic [ref=f1e1750]:
+                  - generic [ref=f1e1751]: MANE Select
+                  - generic [ref=f1e1752]: GENCODE Primary
+                  - generic [ref=f1e1753]: Canonical
+                - button "+ 35 transcripts" [ref=f1e1755] [cursor=pointer]:
+                  - generic [ref=f1e1756]: + 35
+                  - generic [ref=f1e1757]: transcripts
+              - cell "synonymous_variant" [ref=f1e1758]
+              - cell [ref=f1e1763]
+            - row [ref=f1e1764]:
+              - cell "rs79923828 SNV" [ref=f1e1765]:
+                - generic [ref=f1e1766]: rs79923828
+                - generic [ref=f1e1767]: SNV
+              - cell "T" [ref=f1e1768]
+              - cell [ref=f1e1769]:
+                - button "22:31,278,313" [ref=f1e1770] [cursor=pointer]
+              - cell "C" [ref=f1e1771]
+              - cell "PIK3IP1 ENSG00000100100.16 reverse strand" [ref=f1e1772]:
+                - generic [ref=f1e1773]:
+                  - generic [ref=f1e1774]: PIK3IP1
+                  - button "ENSG00000100100.16" [ref=f1e1775] [cursor=pointer]
+                - generic [ref=f1e1776]: reverse strand
+              - cell "ENST00000215912.10 protein_coding MANE Select GENCODE Primary Canonical + 10 transcripts" [ref=f1e1777]:
+                - button "ENST00000215912.10" [ref=f1e1779] [cursor=pointer]
+                - generic [ref=f1e1780]: protein_coding
+                - generic [ref=f1e1781]:
+                  - generic [ref=f1e1782]: MANE Select
+                  - generic [ref=f1e1783]: GENCODE Primary
+                  - generic [ref=f1e1784]: Canonical
+                - button "+ 10 transcripts" [ref=f1e1786] [cursor=pointer]:
+                  - generic [ref=f1e1787]: + 10
+                  - generic [ref=f1e1788]: transcripts
+              - cell "downstream_gene_variant" [ref=f1e1789]
+              - cell [ref=f1e1794]
+            - row [ref=f1e1795]:
+              - cell "LIMK2 ENSG00000182541.20 forward strand" [ref=f1e1796]:
+                - generic [ref=f1e1797]:
+                  - generic [ref=f1e1798]: LIMK2
+                  - button "ENSG00000182541.20" [ref=f1e1799] [cursor=pointer]
+                - generic [ref=f1e1800]: forward strand
+              - cell "ENST00000331728.9 protein_coding MANE Select GENCODE Primary Canonical + 33 transcripts" [ref=f1e1801]:
+                - button "ENST00000331728.9" [ref=f1e1803] [cursor=pointer]
+                - generic [ref=f1e1804]: protein_coding
+                - generic [ref=f1e1805]:
+                  - generic [ref=f1e1806]: MANE Select
+                  - generic [ref=f1e1807]: GENCODE Primary
+                  - generic [ref=f1e1808]: Canonical
+                - button "+ 33 transcripts" [ref=f1e1810] [cursor=pointer]:
+                  - generic [ref=f1e1811]: + 33
+                  - generic [ref=f1e1812]: transcripts
+              - cell "synonymous_variant" [ref=f1e1813]
+              - cell [ref=f1e1818]
+            - row [ref=f1e1819]:
+              - cell "rs114246562 SNV" [ref=f1e1820]:
+                - generic [ref=f1e1821]: rs114246562
+                - generic [ref=f1e1822]: SNV
+              - cell "G" [ref=f1e1823]
+              - cell [ref=f1e1824]:
+                - button "22:33,274,442" [ref=f1e1825] [cursor=pointer]
+              - cell "A" [ref=f1e1826]
+              - cell "LARGE1 ENSG00000133424.24 reverse strand" [ref=f1e1827]:
+                - generic [ref=f1e1828]:
+                  - generic [ref=f1e1829]: LARGE1
+                  - button "ENSG00000133424.24" [ref=f1e1830] [cursor=pointer]
+                - generic [ref=f1e1831]: reverse strand
+              - cell "ENST00000397394.8 protein_coding MANE Select GENCODE Primary Canonical + 50 transcripts" [ref=f1e1832]:
+                - button "ENST00000397394.8" [ref=f1e1834] [cursor=pointer]
+                - generic [ref=f1e1835]: protein_coding
+                - generic [ref=f1e1836]:
+                  - generic [ref=f1e1837]: MANE Select
+                  - generic [ref=f1e1838]: GENCODE Primary
+                  - generic [ref=f1e1839]: Canonical
+                - button "+ 50 transcripts" [ref=f1e1841] [cursor=pointer]:
+                  - generic [ref=f1e1842]: + 50
+                  - generic [ref=f1e1843]: transcripts
+              - cell "synonymous_variant" [ref=f1e1844]
+              - cell [ref=f1e1849]
+            - row [ref=f1e1850]:
+              - cell "rs59349720 SNV" [ref=f1e1851]:
+                - generic [ref=f1e1852]: rs59349720
+                - generic [ref=f1e1853]: SNV
+              - cell "G" [ref=f1e1854]
+              - cell [ref=f1e1855]:
+                - button "22:33,650,466" [ref=f1e1856] [cursor=pointer]
+              - cell "A" [ref=f1e1857]
+              - cell "LARGE1 ENSG00000133424.24 reverse strand" [ref=f1e1858]:
+                - generic [ref=f1e1859]:
+                  - generic [ref=f1e1860]: LARGE1
+                  - button "ENSG00000133424.24" [ref=f1e1861] [cursor=pointer]
+                - generic [ref=f1e1862]: reverse strand
+              - cell "ENST00000397394.8 protein_coding MANE Select GENCODE Primary Canonical + 56 transcripts" [ref=f1e1863]:
+                - button "ENST00000397394.8" [ref=f1e1865] [cursor=pointer]
+                - generic [ref=f1e1866]: protein_coding
+                - generic [ref=f1e1867]:
+                  - generic [ref=f1e1868]: MANE Select
+                  - generic [ref=f1e1869]: GENCODE Primary
+                  - generic [ref=f1e1870]: Canonical
+                - button "+ 56 transcripts" [ref=f1e1872] [cursor=pointer]:
+                  - generic [ref=f1e1873]: + 56
+                  - generic [ref=f1e1874]: transcripts
+              - cell "synonymous_variant" [ref=f1e1875]
+              - cell [ref=f1e1880]
+            - row [ref=f1e1881]:
+              - cell "rs115801300 SNV" [ref=f1e1882]:
+                - generic [ref=f1e1883]: rs115801300
+                - generic [ref=f1e1884]: SNV
+              - cell "G" [ref=f1e1885]
+              - cell [ref=f1e1886]:
+                - button "22:33,650,633" [ref=f1e1887] [cursor=pointer]
+              - cell "T" [ref=f1e1888]
+              - cell "LARGE1 ENSG00000133424.24 reverse strand" [ref=f1e1889]:
+                - generic [ref=f1e1890]:
+                  - generic [ref=f1e1891]: LARGE1
+                  - button "ENSG00000133424.24" [ref=f1e1892] [cursor=pointer]
+                - generic [ref=f1e1893]: reverse strand
+              - cell "ENST00000397394.8 protein_coding MANE Select GENCODE Primary Canonical + 56 transcripts" [ref=f1e1894]:
+                - button "ENST00000397394.8" [ref=f1e1896] [cursor=pointer]
+                - generic [ref=f1e1897]: protein_coding
+                - generic [ref=f1e1898]:
+                  - generic [ref=f1e1899]: MANE Select
+                  - generic [ref=f1e1900]: GENCODE Primary
+                  - generic [ref=f1e1901]: Canonical
+                - button "+ 56 transcripts" [ref=f1e1903] [cursor=pointer]:
+                  - generic [ref=f1e1904]: + 56
+                  - generic [ref=f1e1905]: transcripts
+              - cell "missense_variant" [ref=f1e1906]
+              - cell [ref=f1e1911]
+            - row [ref=f1e1912]:
+              - cell "rs114289284 SNV" [ref=f1e1913]:
+                - generic [ref=f1e1914]: rs114289284
+                - generic [ref=f1e1915]: SNV
+              - cell "G" [ref=f1e1916]
+              - cell [ref=f1e1917]:
+                - button "22:38,699,831" [ref=f1e1918] [cursor=pointer]
+              - cell "A" [ref=f1e1919]
+              - cell "JOSD1 ENSG00000100221.13 reverse strand" [ref=f1e1920]:
+                - generic [ref=f1e1921]:
+                  - generic [ref=f1e1922]: JOSD1
+                  - button "ENSG00000100221.13" [ref=f1e1923] [cursor=pointer]
+                - generic [ref=f1e1924]: reverse strand
+              - cell "ENST00000683374.1 protein_coding MANE Select GENCODE Primary Canonical + 15 transcripts" [ref=f1e1925]:
+                - button "ENST00000683374.1" [ref=f1e1927] [cursor=pointer]
+                - generic [ref=f1e1928]: protein_coding
+                - generic [ref=f1e1929]:
+                  - generic [ref=f1e1930]: MANE Select
+                  - generic [ref=f1e1931]: GENCODE Primary
+                  - generic [ref=f1e1932]: Canonical
+                - button "+ 15 transcripts" [ref=f1e1934] [cursor=pointer]:
+                  - generic [ref=f1e1935]: + 15
+                  - generic [ref=f1e1936]: transcripts
+              - cell "missense_variant" [ref=f1e1937]
+              - cell [ref=f1e1942]
+            - row [ref=f1e1943]:
+              - cell "rs5750728 SNV" [ref=f1e1944]:
+                - generic [ref=f1e1945]: rs5750728
+                - generic [ref=f1e1946]: SNV
+              - cell "C" [ref=f1e1947]
+              - cell [ref=f1e1948]:
+                - button "22:39,044,144" [ref=f1e1949] [cursor=pointer]
+              - cell "T" [ref=f1e1950]
+              - cell "APOBEC3F ENSG00000128394.19 forward strand" [ref=f1e1951]:
+                - generic [ref=f1e1952]:
+                  - generic [ref=f1e1953]: APOBEC3F
+                  - button "ENSG00000128394.19" [ref=f1e1954] [cursor=pointer]
+                - generic [ref=f1e1955]: forward strand
+              - cell "ENST00000308521.10 protein_coding MANE Select GENCODE Primary Canonical + 9 transcripts" [ref=f1e1956]:
+                - button "ENST00000308521.10" [ref=f1e1958] [cursor=pointer]
+                - generic [ref=f1e1959]: protein_coding
+                - generic [ref=f1e1960]:
+                  - generic [ref=f1e1961]: MANE Select
+                  - generic [ref=f1e1962]: GENCODE Primary
+                  - generic [ref=f1e1963]: Canonical
+                - button "+ 9 transcripts" [ref=f1e1965] [cursor=pointer]:
+                  - generic [ref=f1e1966]: + 9
+                  - generic [ref=f1e1967]: transcripts
+              - cell "intron_variant" [ref=f1e1968]
+              - cell [ref=f1e1973]
+            - row [ref=f1e1974]:
+              - cell "rs17565 SNV" [ref=f1e1975]:
+                - generic [ref=f1e1976]: rs17565
+                - generic [ref=f1e1977]: SNV
+              - cell "T" [ref=f1e1978]
+              - cell [ref=f1e1979]:
+                - button "22:39,231,816" [ref=f1e1980] [cursor=pointer]
+              - cell "C" [ref=f1e1981]
+              - cell "PDGFB ENSG00000100311.19 reverse strand" [ref=f1e1982]:
+                - generic [ref=f1e1983]:
+                  - generic [ref=f1e1984]: PDGFB
+                  - button "ENSG00000100311.19" [ref=f1e1985] [cursor=pointer]
+                - generic [ref=f1e1986]: reverse strand
+              - cell "ENST00000331163.11 protein_coding MANE Select GENCODE Primary Canonical + 8 transcripts" [ref=f1e1987]:
+                - button "ENST00000331163.11" [ref=f1e1989] [cursor=pointer]
+                - generic [ref=f1e1990]: protein_coding
+                - generic [ref=f1e1991]:
+                  - generic [ref=f1e1992]: MANE Select
+                  - generic [ref=f1e1993]: GENCODE Primary
+                  - generic [ref=f1e1994]: Canonical
+                - button "+ 8 transcripts" [ref=f1e1996] [cursor=pointer]:
+                  - generic [ref=f1e1997]: + 8
+                  - generic [ref=f1e1998]: transcripts
+              - cell "missense_variant" [ref=f1e1999]
+              - cell [ref=f1e2004]
+            - row [ref=f1e2005]:
+              - cell "rs114948690 SNV" [ref=f1e2006]:
+                - generic [ref=f1e2007]: rs114948690
+                - generic [ref=f1e2008]: SNV
+              - cell "A" [ref=f1e2009]
+              - cell [ref=f1e2010]:
+                - button "22:39,743,860" [ref=f1e2011] [cursor=pointer]
+              - cell "G" [ref=f1e2012]
+              - cell "ENTHD1 ENSG00000176177.10 reverse strand" [ref=f1e2013]:
+                - generic [ref=f1e2014]:
+                  - generic [ref=f1e2015]: ENTHD1
+                  - button "ENSG00000176177.10" [ref=f1e2016] [cursor=pointer]
+                - generic [ref=f1e2017]: reverse strand
+              - cell "ENST00000325157.7 protein_coding MANE Select GENCODE Primary Canonical" [ref=f1e2018]:
+                - button "ENST00000325157.7" [ref=f1e2020] [cursor=pointer]
+                - generic [ref=f1e2021]: protein_coding
+                - generic [ref=f1e2022]:
+                  - generic [ref=f1e2023]: MANE Select
+                  - generic [ref=f1e2024]: GENCODE Primary
+                  - generic [ref=f1e2025]: Canonical
+              - cell "missense_variant" [ref=f1e2026]
+              - cell [ref=f1e2031]
+            - row [ref=f1e2032]:
+              - cell "rs115302874 SNV" [ref=f1e2033]:
+                - generic [ref=f1e2034]: rs115302874
+                - generic [ref=f1e2035]: SNV
+              - cell "A" [ref=f1e2036]
+              - cell [ref=f1e2037]:
+                - button "22:39,744,238" [ref=f1e2038] [cursor=pointer]
+              - cell "G" [ref=f1e2039]
+              - cell "ENTHD1 ENSG00000176177.10 reverse strand" [ref=f1e2040]:
+                - generic [ref=f1e2041]:
+                  - generic [ref=f1e2042]: ENTHD1
+                  - button "ENSG00000176177.10" [ref=f1e2043] [cursor=pointer]
+                - generic [ref=f1e2044]: reverse strand
+              - cell "ENST00000325157.7 protein_coding MANE Select GENCODE Primary Canonical" [ref=f1e2045]:
+                - button "ENST00000325157.7" [ref=f1e2047] [cursor=pointer]
+                - generic [ref=f1e2048]: protein_coding
+                - generic [ref=f1e2049]:
+                  - generic [ref=f1e2050]: MANE Select
+                  - generic [ref=f1e2051]: GENCODE Primary
+                  - generic [ref=f1e2052]: Canonical
+              - cell "missense_variant" [ref=f1e2053]
+              - cell [ref=f1e2058]
+            - row [ref=f1e2059]:
+              - cell "rs115365592 SNV" [ref=f1e2060]:
+                - generic [ref=f1e2061]: rs115365592
+                - generic [ref=f1e2062]: SNV
+              - cell "C" [ref=f1e2063]
+              - cell [ref=f1e2064]:
+                - button "22:40,019,319" [ref=f1e2065] [cursor=pointer]
+              - cell "T" [ref=f1e2066]
+              - cell "FAM83F ENSG00000133477.18 forward strand" [ref=f1e2067]:
+                - generic [ref=f1e2068]:
+                  - generic [ref=f1e2069]: FAM83F
+                  - button "ENSG00000133477.18" [ref=f1e2070] [cursor=pointer]
+                - generic [ref=f1e2071]: forward strand
+              - cell "ENST00000333407.11 protein_coding MANE Select GENCODE Primary Canonical + 2 transcripts" [ref=f1e2072]:
+                - button "ENST00000333407.11" [ref=f1e2074] [cursor=pointer]
+                - generic [ref=f1e2075]: protein_coding
+                - generic [ref=f1e2076]:
+                  - generic [ref=f1e2077]: MANE Select
+                  - generic [ref=f1e2078]: GENCODE Primary
+                  - generic [ref=f1e2079]: Canonical
+                - button "+ 2 transcripts" [ref=f1e2081] [cursor=pointer]:
+                  - generic [ref=f1e2082]: + 2
+                  - generic [ref=f1e2083]: transcripts
+              - cell "missense_variant" [ref=f1e2084]
+              - cell [ref=f1e2089]
+            - row [ref=f1e2090]:
+              - cell "rs5995793 SNV" [ref=f1e2091]:
+                - generic [ref=f1e2092]: rs5995793
+                - generic [ref=f1e2093]: SNV
+              - cell "C" [ref=f1e2094]
+              - cell [ref=f1e2095]:
+                - button "22:40,021,776" [ref=f1e2096] [cursor=pointer]
+              - cell "T" [ref=f1e2097]
+              - cell "FAM83F ENSG00000133477.18 forward strand" [ref=f1e2098]:
+                - generic [ref=f1e2099]:
+                  - generic [ref=f1e2100]: FAM83F
+                  - button "ENSG00000133477.18" [ref=f1e2101] [cursor=pointer]
+                - generic [ref=f1e2102]: forward strand
+              - cell "ENST00000333407.11 protein_coding MANE Select GENCODE Primary Canonical + 2 transcripts" [ref=f1e2103]:
+                - button "ENST00000333407.11" [ref=f1e2105] [cursor=pointer]
+                - generic [ref=f1e2106]: protein_coding
+                - generic [ref=f1e2107]:
+                  - generic [ref=f1e2108]: MANE Select
+                  - generic [ref=f1e2109]: GENCODE Primary
+                  - generic [ref=f1e2110]: Canonical
+                - button "+ 2 transcripts" [ref=f1e2112] [cursor=pointer]:
+                  - generic [ref=f1e2113]: + 2
+                  - generic [ref=f1e2114]: transcripts
+              - cell "synonymous_variant" [ref=f1e2115]
+              - cell [ref=f1e2120]
+            - row [ref=f1e2121]:
+              - cell "rs5995794 SNV" [ref=f1e2122]:
+                - generic [ref=f1e2123]: rs5995794
+                - generic [ref=f1e2124]: SNV
+              - cell "A" [ref=f1e2125]
+              - cell [ref=f1e2126]:
+                - button "22:40,021,816" [ref=f1e2127] [cursor=pointer]
+              - cell "G" [ref=f1e2128]
+              - cell "FAM83F ENSG00000133477.18 forward strand" [ref=f1e2129]:
+                - generic [ref=f1e2130]:
+                  - generic [ref=f1e2131]: FAM83F
+                  - button "ENSG00000133477.18" [ref=f1e2132] [cursor=pointer]
+                - generic [ref=f1e2133]: forward strand
+              - cell "ENST00000333407.11 protein_coding MANE Select GENCODE Primary Canonical + 2 transcripts" [ref=f1e2134]:
+                - button "ENST00000333407.11" [ref=f1e2136] [cursor=pointer]
+                - generic [ref=f1e2137]: protein_coding
+                - generic [ref=f1e2138]:
+                  - generic [ref=f1e2139]: MANE Select
+                  - generic [ref=f1e2140]: GENCODE Primary
+                  - generic [ref=f1e2141]: Canonical
+                - button "+ 2 transcripts" [ref=f1e2143] [cursor=pointer]:
+                  - generic [ref=f1e2144]: + 2
+                  - generic [ref=f1e2145]: transcripts
+              - cell "missense_variant" [ref=f1e2146]
+              - cell [ref=f1e2151]
+            - row [ref=f1e2152]:
+              - cell "rs114043304 SNV" [ref=f1e2153]:
+                - generic [ref=f1e2154]: rs114043304
+                - generic [ref=f1e2155]: SNV
+              - cell "A" [ref=f1e2156]
+              - cell [ref=f1e2157]:
+                - button "22:44,920,488" [ref=f1e2158] [cursor=pointer]
+              - cell "G" [ref=f1e2159]
+              - cell "PHF21B ENSG00000056487.19 reverse strand" [ref=f1e2160]:
+                - generic [ref=f1e2161]:
+                  - generic [ref=f1e2162]: PHF21B
+                  - button "ENSG00000056487.19" [ref=f1e2163] [cursor=pointer]
+                - generic [ref=f1e2164]: reverse strand
+              - cell "ENST00000313237.10 protein_coding MANE Select GENCODE Primary Canonical + 10 transcripts" [ref=f1e2165]:
+                - button "ENST00000313237.10" [ref=f1e2167] [cursor=pointer]
+                - generic [ref=f1e2168]: protein_coding
+                - generic [ref=f1e2169]:
+                  - generic [ref=f1e2170]: MANE Select
+                  - generic [ref=f1e2171]: GENCODE Primary
+                  - generic [ref=f1e2172]: Canonical
+                - button "+ 10 transcripts" [ref=f1e2174] [cursor=pointer]:
+                  - generic [ref=f1e2175]: + 10
+                  - generic [ref=f1e2176]: transcripts
+              - cell "splice_region_variant synonymous_variant" [ref=f1e2177]:
+                - generic [ref=f1e2178]: splice_region_variant
+                - generic [ref=f1e2182]: synonymous_variant
+              - cell [ref=f1e2186]

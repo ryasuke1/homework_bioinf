@@ -1,0 +1,77 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e6]:
+          - link "Ensembl home page":
+            - /url: /
+            - img [ref=f1e7] [cursor=pointer]
+        - link [aria-hidden] [ref=f1e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e14]:
+          - generic [ref=f1e15]: Release 2026-07
+          - link "© EMBL-EBI" [ref=f1e17] [cursor=pointer]:
+            - /url: https://www.ebi.ac.uk
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: Genome data & annotation
+        - link "Archives" [ref=f1e20] [cursor=pointer]:
+          - /url: /help/articles/archives
+        - link "Contact us" [ref=f1e21] [cursor=pointer]:
+          - /url: /contact-us
+    - generic [ref=f1e22]:
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]:
+          - link "Site search" [ref=f1e26] [cursor=pointer]:
+            - /url: /search
+          - link "Genome selector" [ref=f1e31] [cursor=pointer]:
+            - /url: /genome-selector
+        - generic [ref=f1e37]:
+          - link "Genome browser" [ref=f1e38] [cursor=pointer]:
+            - /url: /genome-browser
+          - link "Alignments viewer" [ref=f1e43] [cursor=pointer]:
+            - /url: /structural-variants
+        - link "Feature explorer" [ref=f1e50] [cursor=pointer]:
+          - /url: /feature-explorer
+        - link "BLAST" [ref=f1e57] [cursor=pointer]:
+          - /url: /tools/blast
+        - link "Help & documentation" [ref=f1e69] [cursor=pointer]:
+          - /url: /help
+      - generic [ref=f1e74]:
+        - link "About the project" [ref=f1e75] [cursor=pointer]:
+          - /url: /about
+          - text: About theproject
+        - img "Ensembl mark" [ref=f1e78]
+  - generic [ref=f1e131]:
+    - generic [ref=f1e132]:
+      - generic [ref=f1e133]: Tools
+      - generic [ref=f1e139]:
+        - button "Help" [ref=f1e140] [cursor=pointer]
+        - button [ref=f1e146] [cursor=pointer]
+    - generic [ref=f1e152]:
+      - generic [ref=f1e153]: Due to scheduled infrastructure maintenance, the BLAST and VEP tools will be unavailable from 8:00 AM GMT on November 3rd until the afternoon of November 5th.
+      - generic [ref=f1e155]:
+        - img "Ensembl VEP logo" [ref=f1e156]
+        - generic [ref=f1e157]: Run a job
+        - generic [ref=f1e159]:
+          - generic [ref=f1e160]: Transcript set
+          - combobox [ref=f1e162]:
+            - option "GENCODE 50" [selected]
+        - generic [ref=f1e163]:
+          - generic [ref=f1e164]:
+            - generic [ref=f1e165]: Submission name
+            - textbox "Submission name" [ref=f1e167]:
+              - /placeholder: Optional
+          - button "Run" [disabled] [ref=f1e168]
+        - generic [ref=f1e169]: Variant Effect Predictor
+        - generic [ref=f1e173]: Jobs list
+    - generic [ref=f1e175]:
+      - button "Clear all" [ref=f1e177] [cursor=pointer]
+      - generic [ref=f1e179]:
+        - generic [ref=f1e180]: Genome
+        - generic [ref=f1e181]: HumanGRCh38.p14
+        - link [ref=f1e183] [cursor=pointer]:
+          - /url: /tools/vep/genome-selector
+          - button "Change" [ref=f1e184]
+      - generic [ref=f1e186]:
+        - generic [ref=f1e187]: Variants
+        - button [ref=f1e189] [cursor=pointer]

@@ -1,0 +1,87 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e6]:
+          - link "Ensembl home page":
+            - /url: /
+            - img [ref=f1e7] [cursor=pointer]
+        - link [aria-hidden] [ref=f1e11] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e14]:
+          - generic [ref=f1e15]: Release 2026-07
+          - link "© EMBL-EBI" [ref=f1e17] [cursor=pointer]:
+            - /url: https://www.ebi.ac.uk
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: Genome data & annotation
+        - link "Archives" [ref=f1e20] [cursor=pointer]:
+          - /url: /help/articles/archives
+        - link "Contact us" [ref=f1e21] [cursor=pointer]:
+          - /url: /contact-us
+    - generic [ref=f1e22]:
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]:
+          - link "Site search" [ref=f1e26] [cursor=pointer]:
+            - /url: /search
+          - link "Genome selector" [ref=f1e31] [cursor=pointer]:
+            - /url: /genome-selector
+        - generic [ref=f1e37]:
+          - link "Genome browser" [ref=f1e38] [cursor=pointer]:
+            - /url: /genome-browser
+          - link "Alignments viewer" [ref=f1e43] [cursor=pointer]:
+            - /url: /structural-variants
+        - link "Feature explorer" [ref=f1e50] [cursor=pointer]:
+          - /url: /feature-explorer
+        - link "BLAST" [ref=f1e57] [cursor=pointer]:
+          - /url: /tools/blast
+        - link "Help & documentation" [ref=f1e69] [cursor=pointer]:
+          - /url: /help
+      - generic [ref=f1e74]:
+        - link "About the project" [ref=f1e75] [cursor=pointer]:
+          - /url: /about
+          - text: About theproject
+        - img "Ensembl mark" [ref=f1e78]
+  - generic [ref=f1e131]:
+    - generic [ref=f1e132]:
+      - generic [ref=f1e133]: Tools
+      - generic [ref=f1e139]:
+        - button "Help" [ref=f1e140] [cursor=pointer]
+        - button [ref=f1e146] [cursor=pointer]
+    - generic [ref=f1e152]:
+      - generic [ref=f1e153]: Due to scheduled infrastructure maintenance, the BLAST and VEP tools will be unavailable from 8:00 AM GMT on November 3rd until the afternoon of November 5th.
+      - generic [ref=f1e155]:
+        - img "Ensembl VEP logo" [ref=f1e156]
+        - generic [ref=f1e157]: Run a job
+        - generic [ref=f1e159]:
+          - generic [ref=f1e160]: Transcript set
+          - combobox [ref=f1e162]:
+            - option "GENCODE 50" [selected]
+        - generic [ref=f1e163]:
+          - generic [ref=f1e164]:
+            - generic [ref=f1e165]: Submission name
+            - textbox "Submission name" [ref=f1e167]:
+              - /placeholder: Optional
+          - button "Run" [ref=f1e168] [cursor=pointer]
+        - generic [ref=f1e169]: Variant Effect Predictor
+        - generic [ref=f1e173]: Jobs list
+    - generic [ref=f1e175]:
+      - button "Clear all" [ref=f1e177] [cursor=pointer]
+      - generic [ref=f1e179]:
+        - generic [ref=f1e180]: Genome
+        - generic [ref=f1e181]: HumanGRCh38.p14
+        - link [ref=f1e183] [cursor=pointer]:
+          - /url: /tools/vep/genome-selector
+          - button "Change" [ref=f1e184]
+      - generic [ref=f1e186]:
+        - generic [ref=f1e187]: Variants
+        - generic [ref=f1e220]: "##fileformat=VCFv4.2 ##reference=GRCh38 ##source=Ensembl_VEP_example_homo_sapiens_GRCh38.vcf_release_116 #CHROM POS ID REF ALT QUAL FILTER INFO 21 25592860 rs10576 T C . . . 21 25592893 rs1057885 T C . . . 21 25603910 rs7278168 C T . . . 21 25606638 rs3989369 A G . . . 21 25607440 rs61735760 C T . . . 21 32685836 rs114942253 C T . . . 21 33414987 rs4986958 C G . . . 21 37065660 rs73901831 T G . . . 21 38819624 rs113417859 C T . . . 21 38819714 rs461155 A G . . . 21 38821689 rs116476013 C T . . . 22 17181903 rs7289170 A G . . . 22 19353405 rs34000365 G A . . . 22 19378003 rs115877869 G C . . . 22 19383643 rs61735928 G A . . . 22 19385577 rs115157927 A T . . . 22 19396832 rs9618556 C T . . . 22 19972976 rs114971216 C T . . . 22 19973143 rs115736959 G A . . . 22 19981410 rs116398106 G A . . . 22 21643930 rs61739341 G A . . . 22 21962760 rs115446312 G A . . . 22 21970233 rs116048331 C T . . . 22 23160895 rs115006916 A T . . . 22 24187416 rs115131208 C T . . . 22 28742305 rs17885497 T C . . . 22 28745929 rs17884212 A G . . . 22 30427209 rs5753130 T C . . . 22 30461461 rs5749104 A G . . . 22 30468542 rs115812777 C T . . . 22 30470519 rs116155456 G A . . . 22 30555895 rs112070427 G A . . . 22 30557308 rs2267161 C T . . . 22 31089937 rs113930388 C T . . . 22 31091696 rs11913728 C T . . . 22 31096797 rs116641021 C T . . . 22 31267856 rs2228619 C G . . . 22 31278313 rs79923828 T C . . . 22 33274442 rs114246562 G A . . . 22 33650466 rs59349720 G A . . . 22 33650633 rs115801300 G T . . . 22 38699831 rs114289284 G A . . . 22 39044144 rs5750728 C T . . . 22 39231816 rs17565 T C . . . 22 39743860 rs114948690 A G . . . 22 39744238 rs115302874 A G . . . 22 40019319 rs115365592 C T . . . 22 40021776 rs5995793 C T . . . 22 40021816 rs5995794 A G . . . 22 44920488 rs114043304 A G . . ."
+        - button "Change" [ref=f1e222] [cursor=pointer]
+      - generic [ref=f1e223]:
+        - generic [ref=f1e224]: Job options
+        - button "Variant representations" [ref=f1e228] [cursor=pointer]
+        - button "Variant impact predictions" [ref=f1e233] [cursor=pointer]
+        - button "Allele frequencies" [ref=f1e238] [cursor=pointer]
+        - button "Genes & transcripts" [ref=f1e243] [cursor=pointer]
+        - button "Protein & functional" [ref=f1e248] [cursor=pointer]
+        - button "Regulatory" [ref=f1e253] [cursor=pointer]
+        - button "Phenotype & disease associations" [ref=f1e258] [cursor=pointer]

@@ -1,0 +1,15 @@
+import nbformat as nbf
+from pathlib import Path
+nb=nbf.v4.new_notebook()
+nb['metadata']={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'},'language_info':{'name':'python','version':'3.12'}}
+nb['cells']=[
+nbf.v4.new_markdown_cell('# Домашнее задание 6 — докинг левотироксина\n**Студент:** Хубанов Очир Валентинович\n\nДокинг выполнен AutoDock Vina 1.2.5 для мишени integrin αVβ3, PDB 1JV2. Native ligand не использовался, как разрешено заданием.'),
+nbf.v4.new_code_cell("from pathlib import Path\nimport re\nroot=Path('..') if Path('../data/1JV2.pdb').exists() else Path('.')\nprint('Рабочая папка:', root.resolve())"),
+nbf.v4.new_markdown_cell('## 1. Лиганд и препарат\nКоммерческое наименование в исходной таблице — **левотироксин**. Действующее вещество — синтетический L-тироксин (T4, левотироксин, обычно в лекарственной форме натриевой соли), формула C15H11I4NO4. Применяется как заместительная терапия при врождённом или приобретённом гипотиреозе, а также по показаниям при некоторых заболеваниях щитовидной железы. После превращения части T4 в T3 гормон связывается с ядерными рецепторами щитовидных гормонов, которые регулируют транскрипцию генов.\n\n**Предупреждение:** результаты докинга учебные и не предназначены для самолечения или клинических выводов.'),
+nbf.v4.new_code_cell("smiles='N[C@@H](CC1=CC(I)=C(OC2=CC(I)=C(O)C(I)=C2)C(I)=C1)C(O)=O'\npdb_id='1JV2'\nbox_center=(18.8,30.5,48.9)\nbox_size=(24.0,24.0,24.0)\nprint('SMILES:', smiles)\nprint('Target:', pdb_id, 'box center:', box_center, 'size:', box_size)"),
+nbf.v4.new_markdown_cell('## 2. Подготовка мишени\nЗагружена кристаллическая структура 1JV2 из RCSB PDB. Для подготовки докинга оставлены белковые ATOM-записи цепей A и B, а гликаны, кристаллизационная вода и ионы удалены. Заряды и AutoDock-типирование выполнены Meeko.'),
+nbf.v4.new_code_cell("from pathlib import Path\nprotein=Path('../data/1JV2_protein.pdb')\nreceptor=Path('../data/receptor.pdbqt')\nprint('Prepared receptor:', receptor, receptor.exists())\nprint('Protein lines:', sum(1 for x in protein.read_text().splitlines() if x.startswith('ATOM  ')))"),
+nbf.v4.new_markdown_cell('## 3. Докинг\nAutoDock Vina 1.2.5, exhaustiveness=16, num_modes=9, random seed=20261223. Поисковый бокс 24×24×24 Å с центром (18.8, 30.5, 48.9) Å около β3 A-domain/MIDAS. Лучшая поза имеет affinity −5.978 kcal/mol.'),
+nbf.v4.new_code_cell("log=Path('../results/vina.log').read_text()\nprint('Vina result:')\nprint([line for line in log.splitlines() if line.strip().startswith('1       ')][0])"),
+nbf.v4.new_markdown_cell('## 4. Файлы результата\n- `results/levothyroxine_1JV2_pose.pdb` — лучшая поза лиганда.\n- `results/levothyroxine_1JV2_complex.pdb` — подготовленный рецептор с добавленной позой лиганда.\n- `figures/01_prepared_target.png` — мишень.\n- `figures/02_original_ligand.png` — исходный лиганд.\n- `figures/03_docking_box.png` — бокс.\n- `figures/04_docked_pose.png` — результат докинга.')]
+nbf.write(nb, 'hw6/notebooks/HW6_levothyroxine_integrin_docking.ipynb')

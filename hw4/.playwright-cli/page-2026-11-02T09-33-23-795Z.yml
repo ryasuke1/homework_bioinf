@@ -1,0 +1,178 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "gnomAD browser" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f3e8]:
+        - combobox [ref=f3e9]:
+          - option "gnomAD v4.1.2" [selected]
+          - option "gnomAD v3.1.2"
+          - option "gnomAD SVs v4.1.0"
+          - option "gnomAD CNVs v4.1.0"
+          - option "gnomAD v2.1.1"
+          - option "gnomAD SVs v2.1"
+          - option "ExAC"
+        - combobox "Search" [ref=f3e12] [cursor=pointer]
+      - list [ref=f3e13]:
+        - listitem [ref=f3e14]:
+          - link "About" [ref=f3e15] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f3e16]:
+          - link "Team" [ref=f3e17] [cursor=pointer]:
+            - /url: /team
+        - listitem [ref=f3e18]:
+          - link "Federated" [ref=f3e19] [cursor=pointer]:
+            - /url: /federated
+        - listitem [ref=f3e20]:
+          - link "Stats" [ref=f3e21] [cursor=pointer]:
+            - /url: /stats
+        - listitem [ref=f3e22]:
+          - link "Policies" [ref=f3e23] [cursor=pointer]:
+            - /url: /policies
+        - listitem [ref=f3e24]:
+          - link "Publications" [ref=f3e25] [cursor=pointer]:
+            - /url: /publications
+        - listitem [ref=f3e26]:
+          - link "Blog" [ref=f3e27] [cursor=pointer]:
+            - /url: https://gnomad.broadinstitute.org/news/
+        - listitem [ref=f3e28]:
+          - link "Changelog" [ref=f3e29] [cursor=pointer]:
+            - /url: https://gnomad.broadinstitute.org/news/changelog/
+        - listitem [ref=f3e30]:
+          - link "Data" [ref=f3e31] [cursor=pointer]:
+            - /url: /data
+        - listitem [ref=f3e32]:
+          - link "Forum" [ref=f3e33] [cursor=pointer]:
+            - /url: https://discuss.gnomad.broadinstitute.org
+        - listitem [ref=f3e34]:
+          - link "Contact" [ref=f3e35] [cursor=pointer]:
+            - /url: /contact
+        - listitem [ref=f3e36]:
+          - link "Help/FAQ" [ref=f3e37] [cursor=pointer]:
+            - /url: /help
+    - generic [ref=f3e38]:
+      - text: Missed our recent talk on common misconceptions about gnomAD?
+      - link "Watch the recording" [ref=f3e39] [cursor=pointer]:
+        - /url: https://docs.google.com/document/d/1HbD2HjdOUVZCf_0-zgEQyjNkTmKUGeGOh_VYTHTv490/edit?tab=t.0#heading=h.t8hwrqi0tmmw
+      - text: covering what the resource is, what metadata are available, and the types of studies it includes.
+  - status [ref=f3e40]
+  - generic [ref=f3e41]:
+    - generic [ref=f3e42]:
+      - img "gnomAD" [ref=f3e43]
+      - heading "Genome Aggregation Database" [level=1] [ref=f3e46]
+    - generic [ref=f3e47]:
+      - combobox [ref=f3e48]:
+        - option "gnomAD v4.1.2" [selected]
+        - option "gnomAD v3.1.2"
+        - option "gnomAD SVs v4.1.0"
+        - option "gnomAD CNVs v4.1.0"
+        - option "gnomAD v2.1.1"
+        - option "gnomAD SVs v2.1"
+        - option "ExAC"
+      - combobox "Search by gene, region, or variant" [ref=f3e51] [cursor=pointer]
+    - generic [ref=f3e52]: Or
+    - list [ref=f3e53]:
+      - listitem [ref=f3e54]:
+        - link "Explore the gnomAD LR beta release" [ref=f3e55] [cursor=pointer]:
+          - /url: https://long-read-beta.gnomad.broadinstitute.org/
+      - listitem [ref=f3e56]:
+        - link "Download gnomAD data" [ref=f3e57] [cursor=pointer]:
+          - /url: /downloads
+      - listitem [ref=f3e58]:
+        - link "Read gnomAD publications" [ref=f3e59] [cursor=pointer]:
+          - /url: /publications
+      - listitem [ref=f3e60]:
+        - link "Find co-occurrence of two variants" [ref=f3e61] [cursor=pointer]:
+          - /url: /variant-cooccurrence
+      - listitem [ref=f3e62]:
+        - link "Browse tandem repeats in gnomAD" [ref=f3e63] [cursor=pointer]:
+          - /url: /short-tandem-repeats?dataset=gnomad_r4
+      - listitem [ref=f3e64]:
+        - link "Locate features not yet in gnomAD v4" [ref=f3e65] [cursor=pointer]:
+          - /url: /help/what-features-are-not-yet-in-v4-and-where-can-i-find-them
+    - paragraph [ref=f3e66]:
+      - text: Please note that the gnomAD v3 genomes are now part of gnomAD v4. For more information, see
+      - link "\"Should I switch to the latest version of gnomAD?\"" [ref=f3e67] [cursor=pointer]:
+        - /url: /help/should-i-switch-to-the-latest-version-of-gnomad
+    - heading "Examples" [level=2] [ref=f3e68]
+    - list [ref=f3e69]:
+      - listitem [ref=f3e70]:
+        - text: "Gene:"
+        - link "PCSK9" [ref=f3e71] [cursor=pointer]:
+          - /url: /gene/ENSG00000169174
+      - listitem [ref=f3e72]:
+        - text: "Transcript:"
+        - link "ENST00000302118" [ref=f3e73] [cursor=pointer]:
+          - /url: /transcript/ENST00000302118
+      - listitem [ref=f3e74]:
+        - text: "Variant:"
+        - link "1-55051215-G-GA" [ref=f3e75] [cursor=pointer]:
+          - /url: /variant/1-55051215-G-GA?dataset=gnomad_r4
+      - listitem [ref=f3e76]:
+        - text: "Structural variant region:"
+        - link "19-11078371-11144910" [ref=f3e77] [cursor=pointer]:
+          - /url: /region/19-11078371-11144910?dataset=gnomad_sv_r4
+      - listitem [ref=f3e78]:
+        - text: "Copy number variant region:"
+        - link "1-55039447-55064852" [ref=f3e79] [cursor=pointer]:
+          - /url: /region/1-55039447-55064852?dataset=gnomad_cnv_r4
+      - listitem [ref=f3e80]:
+        - text: "Mitochondrial variant:"
+        - link "M-8602-T-C" [ref=f3e81] [cursor=pointer]:
+          - /url: /variant/M-8602-T-C?dataset=gnomad_r4
+      - listitem [ref=f3e82]:
+        - link "Short tandem repeat" [ref=f3e83] [cursor=pointer]:
+          - /url: /short-tandem-repeats?dataset=gnomad_r4
+        - text: "locus:"
+        - link "ATXN1" [ref=f3e84] [cursor=pointer]:
+          - /url: short-tandem-repeat/ATXN1?dataset=gnomad_r4
+      - listitem [ref=f3e85]:
+        - text: "Regional missense constraint (gnomAD v2, GRCh37):"
+        - link "GRIN2A" [ref=f3e86] [cursor=pointer]:
+          - /url: /gene/ENSG00000183454?dataset=gnomad_r2_1&variant=1-55505647-G-T&variant=1-55523855-G-A
+      - listitem [ref=f3e87]:
+        - text: "Variant co-occurrence (gnomAD v2, GRCh37):"
+        - link "1-55505647-G-T and 1-55523855-G-A" [ref=f3e88] [cursor=pointer]:
+          - /url: /variant-cooccurrence?dataset=gnomad_r2_1&variant=1-55505647-G-T&variant=1-55523855-G-A
+    - heading "New to gnomAD?" [level=2] [ref=f3e89]
+    - paragraph [ref=f3e90]: Check out these resources to learn about gnomAD and how to use it for variant interpretation.
+    - list [ref=f3e91]:
+      - listitem [ref=f3e92]:
+        - link [ref=f3e93] [cursor=pointer]:
+          - /url: https://onlinelibrary.wiley.com/doi/10.1002/humu.24309
+          - emphasis [ref=f3e94]: "Gudmundsson et al. Variant interpretation using population databases: Lessons from gnomAD."
+          - text: Hum Mutat. 2022 Aug;43(8):1012-1030.
+      - listitem [ref=f3e95]:
+        - link "Using gnomAD - tips and tricks (video)" [ref=f3e96] [cursor=pointer]:
+          - /url: https://www.broadinstitute.org/videos/mpg-primer-using-gnomad-tips-and-tricks
+      - listitem [ref=f3e97]:
+        - 'link "gnomAD: Using large genomic data sets to interpret human genetic variation (video)" [ref=f3e98] [cursor=pointer]':
+          - /url: https://www.broadinstitute.org/videos/gnomad-using-large-genomic-data-sets-interpret-human-genetic-variation
+      - listitem [ref=f3e99]:
+        - link "Six lessons for variant interpretation" [ref=f3e100] [cursor=pointer]:
+          - /url: https://rarediseasegenomics.org/blog/six-lessons-for-variant-interpretation
+    - heading "About gnomAD" [level=2] [ref=f3e101]
+    - paragraph [ref=f3e102]:
+      - text: The
+      - link "Genome Aggregation Database" [ref=f3e103] [cursor=pointer]:
+        - /url: /about
+      - text: (gnomAD™) is a resource developed by an international coalition of investigators, with the goal of aggregating and harmonizing both exome and genome sequencing data from a wide variety of large-scale sequencing projects, and making summary data available for the wider scientific community.
+    - paragraph [ref=f3e104]:
+      - text: The v4 data set (GRCh38) provided on this website spans 730,947 exome sequences and 76,215 whole-genome sequences from unrelated individuals, of
+      - link "diverse ancestries" [ref=f3e105] [cursor=pointer]:
+        - /url: /stats#diversity
+      - text: ", sequenced as part of various disease-specific and population genetic studies. The gnomAD Principal Investigators and team can be found"
+      - link "here" [ref=f3e106] [cursor=pointer]:
+        - /url: /team
+      - text: ", and the groups that have contributed data to the current release are listed"
+      - link "here" [ref=f3e107] [cursor=pointer]:
+        - /url: /about
+      - text: .
+    - paragraph [ref=f3e108]:
+      - text: All data here are released for the benefit of the wider biomedical community, without restriction on use - see the
+      - link "terms of use" [ref=f3e109] [cursor=pointer]:
+        - /url: /policies
+      - text: . Sign up for our
+      - link "mailing list" [ref=f3e110] [cursor=pointer]:
+        - /url: https://groups.google.com/forum/#!forum/exac_data_announcements
+      - text: for future release announcements.

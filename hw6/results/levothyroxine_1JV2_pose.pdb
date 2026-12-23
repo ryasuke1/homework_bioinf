@@ -1,0 +1,27 @@
+HEADER    AUTODOCK VINA POSE: LEVOTHYROXINE IN INTEGRIN ALPHAVBETA3 1JV2
+REMARK   1 VINA AFFINITY = -5.978 kcal/mol; MODEL 1; seed 20261223
+HETATM    1  N  T4  L   1      21.179  37.613  45.493  1.00  0.00           N
+HETATM    2  C  T4  L   1      22.057  36.986  46.387  1.00  0.00           C
+HETATM    3  C  T4  L   1      21.676  36.747  47.712  1.00  0.00           C
+HETATM    4  C  T4  L   1      23.084  35.839  48.974  1.00  0.00           C
+HETATM    5  C  T4  L   1      20.398  37.117  48.157  1.00  0.00           C
+HETATM    6  C  T4  L   1      19.533  37.785  47.279  1.00  0.00           C
+HETATM    7  I  T4  L   1      17.643  38.469  47.873  1.00  0.00           I
+HETATM    8  C  T4  L   1      19.919  38.020  45.954  1.00  0.00           C
+HETATM    9  O  T4  L   1      21.589  37.850  44.054  1.00  0.00           O
+HETATM   10  C  T4  L   1      20.531  37.499  42.992  1.00  0.00           C
+HETATM   11  C  T4  L   1      20.277  36.039  42.933  1.00  0.00           C
+HETATM   12  C  T4  L   1      21.081  35.570  42.521  1.00  0.00           C
+HETATM   13  I  T4  L   1      20.193  35.688  43.891  1.00  0.00           I
+HETATM   14  C  T4  L   1      20.883  38.035  41.598  1.00  0.00           C
+HETATM   15  O  T4  L   1      21.514  37.446  40.732  1.00  0.00           O
+HETATM   16  C  T4  L   1      20.329  39.234  41.325  1.00  0.00           C
+HETATM   17  I  T4  L   1      21.075  39.860  41.444  1.00  0.00           I
+HETATM   18  C  T4  L   1      20.023  36.894  49.460  1.00  0.00           C
+HETATM   19  C  T4  L   1      19.605  35.625  49.812  1.00  0.00           C
+HETATM   20  I  T4  L   1      20.199  35.118  50.972  1.00  0.00           I
+HETATM   21  C  T4  L   1      18.669  34.854  49.117  1.00  0.00           C
+HETATM   22  C  T4  L   1      19.863  33.844  51.433  1.00  0.00           C
+HETATM   23  O  T4  L   1      18.334  33.577  49.581  1.00  0.00           O
+HETATM   24  O  T4  L   1      18.930  33.067  50.740  1.00  0.00           O
+END

@@ -1,0 +1,6 @@
+MMLigner pairwise structural alignment
+Assembly 1: RoseTTAFold2_prediction.pdb, Chain A
+Assembly 2: AlphaFold2_prediction.pdb, Chain A
+Aligned residues: 100
+Sequence identity: 100.0%
+CA RMSD after centering: 0.324 A
